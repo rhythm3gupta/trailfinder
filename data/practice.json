@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Snead Farm Loop",
+    "park": "Shenandoah",
+    "state": "VA",
+    "length_km": 5.95,
+    "difficulty": "moderate",
+    "pets_allowed": true,
+    "lat": 38.86,
+    "lon": -78.2
+  },
+  {
+    "name": "Dark Hollow Falls",
+    "park": "Shenandoah",
+    "state": "VA",
+    "length_km": 2.25,
+    "difficulty": "moderate",
+    "pets_allowed": false,
+    "lat": 38.52,
+    "lon": -78.43
+  },
+  {
+    "name": "Stony Man",
+    "park": "Shenandoah",
+    "state": "VA",
+    "length_km": 2.57,
+    "difficulty": "easy",
+    "pets_allowed": false,
+    "lat": 38.59,
+    "lon": -78.38
+  },
+  {
+    "name": "Jordan Pond Path",
+    "park": "Acadia",
+    "state": "ME",
+    "length_km": 5.31,
+    "difficulty": null,
+    "pets_allowed": true,
+    "lat": 44.32,
+    "lon": -68.25
+  },
+  {
+    "name": "Emerald Lake",
+    "park": "Rocky Mountain",
+    "state": "CO",
+    "length_km": 5.79,
+    "difficulty": "moderate",
+    "pets_allowed": false,
+    "lat": 40.31,
+    "lon": -105.65
+  }
+]

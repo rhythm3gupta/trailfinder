@@ -1,3 +1,4 @@
+import json
 from hike_utils import filter_hikes
 
 hikes = [
@@ -65,3 +66,11 @@ if __name__ == "__main__":
     
     for hike in filter_hikes(hikes, state="VA", pets=True):
         print(hike["name"])
+
+    with open("data/practice.json", "w") as file:
+        json.dump(hikes, file, indent=2)
+
+    with open("data/practice.json", "r") as file:
+        loaded_hikes = json.load(file)
+
+    print(loaded_hikes == hikes)
