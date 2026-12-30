@@ -1,0 +1,852 @@
+{
+  "total": "49",
+  "limit": "10",
+  "start": "0",
+  "data": [
+    {
+      "id": "33074D0F-E40E-46BA-9D39-41683BED788C",
+      "url": "https://www.nps.gov/thingstodo/old-rag-circuit.htm",
+      "title": "Old Rag Circuit",
+      "shortDescription": "PARK BOUNDARY | Visitors must obtain an Old Rag day-use ticket in advance of this hike. Pets are not allowed. Old Rag is a popular, very strenuous hike with sweeping views and several scrambles across large rocks. This route starts from the Old Rag parking area on the boundary of the Park.",
+      "images": [
+        {
+          "url": "https://www.nps.gov/common/uploads/cropped_image/D81E610F-AEB6-370C-DA435B8CA6A57818.jpg",
+          "credit": "",
+          "altText": "A man extends his hand on top of a rock to a woman below.",
+          "title": "Old Rag Mountain",
+          "description": "",
+          "caption": "",
+          "crops": [
+            {
+              "aspectRatio": "1.78",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/primary/D81E610F-AEB6-370C-DA435B8CA6A57818.jpg"
+            },
+            {
+              "aspectRatio": "1",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/D81E610F-AEB6-370C-DA435B8CA6A57818.jpg"
+            }
+          ]
+        }
+      ],
+      "relatedParks": [
+        {
+          "states": "VA",
+          "parkCode": "shen",
+          "designation": "National Park",
+          "fullName": "Shenandoah National Park",
+          "url": "https://www.nps.gov/shen/index.htm",
+          "name": "Shenandoah"
+        }
+      ],
+      "relatedOrganizations": [],
+      "tags": [
+        "Shenandoah National Park",
+        "hiking",
+        "rock scramble"
+      ],
+      "latitude": "38.570415",
+      "longitude": "-78.300322",
+      "geometryPoiId": "",
+      "amenities": [],
+      "location": "Central District (Park Boundary)",
+      "seasonDescription": "",
+      "accessibilityInformation": "<p>Although pets are not allowed on the Ridge and Saddle Trails, service animals are welcome.</p>",
+      "isReservationRequired": "true",
+      "ageDescription": "",
+      "petsDescription": "<p>Pets are prohibited on the Ridge, Saddle,\u00a0and Ridge Access trails, as well as the section between Post Office Junction and Old Rag Shelter.</p>",
+      "timeOfDayDescription": "",
+      "feeDescription": "<p>You must purchase a $1\u00a0<a href=\"https://www.nps.gov/shen/planyourvisit/faqs-oldrag.htm\">Old Rag day-use ticket</a>\u00a0prior to going on this\u00a0hike. A <a href=\"https://www.nps.gov/shen/planyourvisit/fees.htm\">Park entrance pass</a> is also required.</p>",
+      "age": "",
+      "arePetsPermittedWithRestrictions": "false",
+      "activities": [
+        {
+          "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA",
+          "name": "Hiking"
+        }
+      ],
+      "activityDescription": "",
+      "locationDescription": "<p><strong>Directions to Old Rag Parking from Sperryville:\u00a0</strong>From Route 211, turn onto Route 522 and follow it south for 0.8-mile. Turn right on Route 231, follow 8 miles, turn right onto Route 601 and follow signs to the Old Rag parking area, approximately 3 miles.<br /> <strong>Directions to Old Rag Parking from Madison:\u00a0</strong>From Route 29 Business, turn onto Route 231 and follow it for 12.8 miles. Turn left onto Route 602. Follow signs for the parking area. Old Rag parking is approximately 3 miles from the turn onto Route 602.</p>",
+      "doFeesApply": "true",
+      "longDescription": "<p><em>From March 1 - November 30, visitors to Old Rag Mountain, including hikers on the Saddle, Ridge, and Ridge Access trails, will need to obtain an Old Rag day-use ticket in advance, in addition to a Park entrance pass.\u00a0Find out more information on our\u00a0</em><a href=\"https://www.nps.gov/shen/planyourvisit/faqs-oldrag.htm\">Old Rag day-use ticket FAQ</a><em>\u00a0page.</em></p> <hr /> <p>Pets are <strong>not\u00a0</strong>allowed on this hike. Featuring an\u00a0adventurous rock scramble\u00a0and a 360-degree view that makes you feel like you're on top of the world,\u00a0there's no wonder why Old Rag is the most popular destination in Shenandoah National Park. While highly rewarding, hiking to the summit is also very physically demanding and can be dangerous if you have not planned properly, so be sure to check out our <a href=\"https://www.nps.gov/places/old-rag.htm\">Old Rag planning guide</a> before you lace up your boots!\u00a0</p> <hr /> <p><strong>Distance: </strong>9.4-mile circuit\u00a0hike<br /> <strong>Difficulty: </strong>Very Strenuous\u00a0(<a href=\"https://www.nps.gov/shen/planyourvisit/how-to-determine-hiking-difficulty.htm\">hiking difficulty scale</a>)<br /> <b>Hiking Time: </b>7\u00a0hours 30\u00a0minutes<br /> <strong>Elevation Gain:\u00a0</strong>2,348\u00a0feet</p> <hr /> <p><strong>Hike Description</strong></p> <ol> <li>From the Old Rag parking area at the Park boundary, take the blue-blazed Ridge Trail.</li> <li>Continue along the Ridge Trail, across the rock scramble and descend on the Saddle Trail (blue-blazed), which becomes a fire road after you pass Old Rag Shelter.</li> <li>At the T-intersection, go right and immediately right again at the fork onto Weakley Hollow Fire Road (yellow-blazed).</li> <li>Turn right onto the Ridge Access Trail and then left onto the Ridge Trail to return to your starting point.</li> </ol> <hr />",
+      "reservationDescription": "<p>You must purchase an\u00a0<a href=\"https://www.nps.gov/shen/planyourvisit/faqs-oldrag.htm\">Old Rag day-use ticket</a>\u00a0prior to going on this\u00a0hike.</p>",
+      "season": [
+        "Winter",
+        "Spring",
+        "Summer",
+        "Fall"
+      ],
+      "topics": [
+        {
+          "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417",
+          "name": "Trails"
+        }
+      ],
+      "durationDescription": "<p>The average hiking duration does not take into consideration fitness, exploration, rest, contemplation, etc.</p>",
+      "arePetsPermitted": "false",
+      "timeOfDay": [],
+      "duration": "7-8 Hours",
+      "credit": "",
+      "relevanceScore": 1.0
+    },
+    {
+      "id": "B14E6F7A-B0BF-4A90-85D4-FFD4CBCB2460",
+      "url": "https://www.nps.gov/thingstodo/stony-man.htm",
+      "title": "Stony Man",
+      "shortDescription": "MILE 41.7 | Pets are not allowed on this hike. This enjoyable hike brings you to an outstanding view of the Shenandoah Valley, Massanutten Mountain, and beyond.",
+      "images": [
+        {
+          "url": "https://www.nps.gov/common/uploads/cropped_image/D79AAFA0-97CB-4765-C8AE1C915FD064C3.jpg",
+          "credit": "",
+          "altText": "A woman with a baby on her back takes a picture with her phone on top of a mountain summit.",
+          "title": "Stony Man Summit",
+          "description": "",
+          "caption": "NPS | M. O'Neill",
+          "crops": [
+            {
+              "aspectRatio": "1.78",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/primary/D79AAFA0-97CB-4765-C8AE1C915FD064C3.jpg"
+            },
+            {
+              "aspectRatio": "1",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/D79AAFA0-97CB-4765-C8AE1C915FD064C3.jpg"
+            }
+          ]
+        }
+      ],
+      "relatedParks": [
+        {
+          "states": "VA",
+          "parkCode": "shen",
+          "designation": "National Park",
+          "fullName": "Shenandoah National Park",
+          "url": "https://www.nps.gov/shen/index.htm",
+          "name": "Shenandoah"
+        }
+      ],
+      "relatedOrganizations": [],
+      "tags": [
+        "Shenandoah National Park",
+        "hiking"
+      ],
+      "latitude": "38.593098",
+      "longitude": "-78.375422",
+      "geometryPoiId": "",
+      "amenities": [],
+      "location": "Central District (Mile 41.7)",
+      "seasonDescription": "",
+      "accessibilityInformation": "<p>Although pets are not allowed on the Stony Man Trail, service animals are welcome.\u00a0This trail does not meet ADA accessibility guidelines.</p>",
+      "isReservationRequired": "false",
+      "ageDescription": "",
+      "petsDescription": "<p>Pets are not allowed on Stony Man Trail.</p>",
+      "timeOfDayDescription": "",
+      "feeDescription": "<p>An entrance fee is required to get into Shenandoah National Park.</p>",
+      "age": "",
+      "arePetsPermittedWithRestrictions": "false",
+      "activities": [
+        {
+          "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA",
+          "name": "Hiking"
+        }
+      ],
+      "activityDescription": "",
+      "locationDescription": "<p>The trailhead for this hike is located at the Stony Man parking area.\u00a0</p>",
+      "doFeesApply": "false",
+      "longDescription": "<p>Pets are<strong> not </strong>allowed on this hike. This enjoyable hike brings you to an outstanding view of the Shenandoah Valley, Massanutten Mountain, and beyond.</p> <hr /> <p><strong>Distance: </strong>1.6-mile round trip\u00a0hike<br /> <strong>Difficulty: </strong>Easiest\u00a0(<a href=\"https://www.nps.gov/shen/planyourvisit/how-to-determine-hiking-difficulty.htm\">hiking difficulty scale</a>)<br /> <b>Hiking Time:\u00a0</b>1 hours<br /> <strong>Elevation Gain:\u00a0</strong>340\u00a0feet</p> <hr /> <p><strong>Hike Description\u00a0</strong></p> <ol> <li>From the Stony Man parking area (mile 41.7), take the Appalachian Trail (A.T.) to the trail post.</li> <li>Continue on the blue-blazed Stony Man Trail to the viewpoint.</li> <li>Then continue on the Stony Man Trail to its intersection with the A.T. and retrace your steps to your starting point.\u00a0</li> </ol> <hr />",
+      "reservationDescription": "",
+      "season": [
+        "Winter",
+        "Spring",
+        "Summer",
+        "Fall"
+      ],
+      "topics": [
+        {
+          "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417",
+          "name": "Trails"
+        }
+      ],
+      "durationDescription": "<p>The average hiking duration does not take into consideration fitness, exploration, rest, contemplation, etc.</p>",
+      "arePetsPermitted": "false",
+      "timeOfDay": [],
+      "duration": "1-2 Hours",
+      "credit": "",
+      "relevanceScore": 1.0
+    },
+    {
+      "id": "A958DD52-D9FE-4B4D-B23C-D5BEA115D2E5",
+      "url": "https://www.nps.gov/thingstodo/lower-whiteoak-falls.htm",
+      "title": "Whiteoak Falls (Lower)",
+      "shortDescription": "PARK BOUNDARY | An easier hike to the base of the lower falls in Whiteoak Canyon. Note that a Park entrance fee is still required.",
+      "images": [
+        {
+          "url": "https://www.nps.gov/common/uploads/cropped_image/D2B2F23B-AADD-4179-401960D4F553FF16.jpg",
+          "credit": "",
+          "altText": "A creek runs through a green forest.",
+          "title": "Whiteoak Canyon Falls",
+          "description": "",
+          "caption": "",
+          "crops": [
+            {
+              "aspectRatio": "1.78",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/primary/D2B2F23B-AADD-4179-401960D4F553FF16.jpg"
+            },
+            {
+              "aspectRatio": "1",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/D2B2F23B-AADD-4179-401960D4F553FF16.jpg"
+            }
+          ]
+        }
+      ],
+      "relatedParks": [
+        {
+          "states": "VA",
+          "parkCode": "shen",
+          "designation": "National Park",
+          "fullName": "Shenandoah National Park",
+          "url": "https://www.nps.gov/shen/index.htm",
+          "name": "Shenandoah"
+        }
+      ],
+      "relatedOrganizations": [],
+      "tags": [
+        "Shenandoah National Park",
+        "hiking",
+        "waterfall"
+      ],
+      "latitude": "38.539497",
+      "longitude": "-78.349299",
+      "geometryPoiId": "",
+      "amenities": [],
+      "location": "Central District (Park Boundary)",
+      "seasonDescription": "",
+      "accessibilityInformation": "This trail does not meet ADA accessibility guidelines.",
+      "isReservationRequired": "false",
+      "ageDescription": "",
+      "petsDescription": "Pets must be on a leash no longer than 6 feet at all times.",
+      "timeOfDayDescription": "",
+      "feeDescription": "<p>An entrance fee is required to get into Shenandoah National Park.</p>",
+      "age": "",
+      "arePetsPermittedWithRestrictions": "true",
+      "activities": [
+        {
+          "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA",
+          "name": "Hiking"
+        }
+      ],
+      "activityDescription": "",
+      "locationDescription": "<p><strong>Directions to boundary trailhead from Sperryville:\u00a0</strong>Follow Route 211 to Route 522 south for 0.8-mile. Turn right on Route 231, follow 10.2 miles to Etlan, turn right on Route 643. Follow for 4.5 miles and turn right onto Route 600. Proceed 3.5 miles to parking area.<br /> <strong>Directions to boundary trailhead from Madison:\u00a0</strong>Route 29 Business, take 231 north for 5.6 miles to Route 670 at Banco. Continue 3.6 miles to Route 643 in Syria. Follow 0.8-mile on Route 643 to Route 600. Continue on Route 600 to the parking area.</p>",
+      "doFeesApply": "false",
+      "longDescription": "<p>An easier hike to the base of the beautiful cascades and lower falls in Whiteoak Canyon. Note that a Park entrance fee is still required.</p> <hr /> <p><strong>Distance: </strong>2-mile round trip\u00a0hike<br /> <strong>Difficulty: </strong>Easiest\u00a0(<a href=\"https://www.nps.gov/shen/planyourvisit/how-to-determine-hiking-difficulty.htm\">hiking difficulty scale</a>)<br /> <b>Hiking Time:\u00a0</b>1 hours 30\u00a0minutes<br /> <strong>Elevation Gain:\u00a0</strong>500\u00a0feet</p> <hr /> <p><strong>Hike Description\u00a0</strong></p> <ol> <li>From the Whiteoak Canyon parking area at the Park boundary, begin on\u00a0Whiteoak Canyon Trail and keep right at the intersection with Cedar Run Trail.</li> <li>Cross a small stream and continue to the base of the lower falls.</li> <li>Return by the same route.</li> </ol> <hr />",
+      "reservationDescription": "",
+      "season": [
+        "Winter",
+        "Spring",
+        "Summer",
+        "Fall"
+      ],
+      "topics": [
+        {
+          "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417",
+          "name": "Trails"
+        }
+      ],
+      "durationDescription": "The average hiking duration does not take into consideration fitness, exploration, rest, contemplation, etc.",
+      "arePetsPermitted": "true",
+      "timeOfDay": [],
+      "duration": "1-2 Hours",
+      "credit": "",
+      "relevanceScore": 1.0
+    },
+    {
+      "id": "0289592D-52C8-462F-9E4E-8CAD6062E80D",
+      "url": "https://www.nps.gov/thingstodo/turk-mountain.htm",
+      "title": "Turk Mountain",
+      "shortDescription": "MILE 94.1 | A hike to the 2,981\u2019 summit of Turk Mountain, located in the Shenandoah Wilderness, that provides a wonderful view to the west.",
+      "images": [
+        {
+          "url": "https://www.nps.gov/common/uploads/cropped_image/A5839F3D-AFDE-EE4A-9CC7F12CB0E43FF9.jpg",
+          "credit": "",
+          "altText": "A mountain peak in the distance.",
+          "title": "Turk Mountain",
+          "description": "",
+          "caption": "",
+          "crops": [
+            {
+              "aspectRatio": "1.78",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/primary/A5839F3D-AFDE-EE4A-9CC7F12CB0E43FF9.jpg"
+            },
+            {
+              "aspectRatio": "1",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/A5839F3D-AFDE-EE4A-9CC7F12CB0E43FF9.jpg"
+            }
+          ]
+        }
+      ],
+      "relatedParks": [
+        {
+          "states": "VA",
+          "parkCode": "shen",
+          "designation": "National Park",
+          "fullName": "Shenandoah National Park",
+          "url": "https://www.nps.gov/shen/index.htm",
+          "name": "Shenandoah"
+        }
+      ],
+      "relatedOrganizations": [],
+      "tags": [
+        "Shenandoah National Park",
+        "hiking"
+      ],
+      "latitude": "38.1290918138865",
+      "longitude": "-78.78449570360236",
+      "geometryPoiId": "",
+      "amenities": [],
+      "location": "South District (Mile 94.1)",
+      "seasonDescription": "",
+      "accessibilityInformation": "<p>This trail does not meet ADA accessibility guidelines.</p>",
+      "isReservationRequired": "false",
+      "ageDescription": "",
+      "petsDescription": "<p>Pets must be on a leash no longer than 6 feet at all times.</p>",
+      "timeOfDayDescription": "",
+      "feeDescription": "<p>An entrance fee is required to get into Shenandoah National Park.</p>",
+      "age": "",
+      "arePetsPermittedWithRestrictions": "true",
+      "activities": [
+        {
+          "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA",
+          "name": "Hiking"
+        }
+      ],
+      "activityDescription": "",
+      "locationDescription": "<p>The trailhead for this hike is located at the Turk Mountain parking area.</p>",
+      "doFeesApply": "false",
+      "longDescription": "<p>A hike to the 2,981 foot\u00a0summit of Turk Mountain, located in the Shenandoah Wilderness, that provides a wonderful view to the west.</p> <hr /> <p><strong>Distance: </strong>2.2-mile round trip hike<br /> <strong>Difficulty: </strong>Easiest (explanation of our <a href=\"https://www.nps.gov/shen/planyourvisit/how-to-determine-hiking-difficulty.htm\">hiking difficulty scale</a>)<br /> <b>Hiking Time: </b>2\u00a0hours 15 minutes<br /> <strong>Elevation Gain:\u00a0</strong>690 feet</p> <hr /> <p><strong>Hike Description\u00a0</strong></p> <ol> <li>From the Turk Mountain parking area (mile 94.1), cross Skyline Drive and take the Appalachian Trail south to the trailpost.</li> <li>Go right onto the Turk Mountain Trail and follow it to the summit for a wonderful view to the west.</li> <li>Retrace your steps to return to your starting point.</li> </ol> <hr />",
+      "reservationDescription": "",
+      "season": [
+        "Winter",
+        "Spring",
+        "Summer",
+        "Fall"
+      ],
+      "topics": [
+        {
+          "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417",
+          "name": "Trails"
+        }
+      ],
+      "durationDescription": "<p>The average hiking duration\u00a0does not take into consideration fitness, exploration, rest, contemplation, etc.</p>",
+      "arePetsPermitted": "true",
+      "timeOfDay": [],
+      "duration": "2-3 Hours",
+      "credit": "",
+      "relevanceScore": 1.0
+    },
+    {
+      "id": "6457E629-733B-432D-88AD-3E69C1103D5C",
+      "url": "https://www.nps.gov/thingstodo/riprap-wildcat-ridge.htm",
+      "title": "Riprap - Wildcat Ridge",
+      "shortDescription": "MILE 90 or 92.1 | This loop can be hiked from Riprap Parking or Wildcat Ridge Parking. It takes you through the forests of the Shenandoah Wilderness and over several stream crossings, while offering beautiful views of the hollows and valley to the west and north.",
+      "images": [
+        {
+          "url": "https://www.nps.gov/common/uploads/cropped_image/19ADC95A-EFA3-FB45-061592EC4C3974C0.jpg",
+          "credit": "",
+          "altText": "A color photograph of a woman sitting on a rock atop a mountain looking to the side.",
+          "title": "Riprap (Chimney Rocks)",
+          "description": "",
+          "caption": "",
+          "crops": [
+            {
+              "aspectRatio": "1.78",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/primary/19ADC95A-EFA3-FB45-061592EC4C3974C0.jpg"
+            },
+            {
+              "aspectRatio": "1",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/19ADC95A-EFA3-FB45-061592EC4C3974C0.jpg"
+            }
+          ]
+        }
+      ],
+      "relatedParks": [
+        {
+          "states": "VA",
+          "parkCode": "shen",
+          "designation": "National Park",
+          "fullName": "Shenandoah National Park",
+          "url": "https://www.nps.gov/shen/index.htm",
+          "name": "Shenandoah"
+        }
+      ],
+      "relatedOrganizations": [],
+      "tags": [
+        "hiking",
+        "Shenandoah National Park"
+      ],
+      "latitude": "38.177746",
+      "longitude": "-78.765162",
+      "geometryPoiId": "",
+      "amenities": [],
+      "location": "South District (Mile 90 or 92.1)",
+      "seasonDescription": "",
+      "accessibilityInformation": "<p>This trail does not meet ADA accessibility guidelines.</p>",
+      "isReservationRequired": "false",
+      "ageDescription": "",
+      "petsDescription": "<p>Pets must be on a leash no longer than 6 feet at all times.</p>",
+      "timeOfDayDescription": "",
+      "feeDescription": "<p>An entrance fee is required to get into Shenandoah National Park.</p>",
+      "age": "",
+      "arePetsPermittedWithRestrictions": "true",
+      "activities": [
+        {
+          "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA",
+          "name": "Hiking"
+        }
+      ],
+      "activityDescription": "",
+      "locationDescription": "<p>You may choose start this hike at either the\u00a0Riprap\u00a0parking area (mile 90) or the\u00a0Wildcat Ridge parking area (mile 92.1).</p>",
+      "doFeesApply": "false",
+      "longDescription": "<p>You may choose start this hike at either the\u00a0Riprap\u00a0parking area or the\u00a0Wildcat Ridge parking area.\u00a0No matter which route you choose, this\u00a0hike\u00a0will take\u00a0you through the forests of the Shenandoah Wilderness and over several stream crossings, while\u00a0offering\u00a0beautiful views of the hollows and valleys to the west and north.</p> <hr /> <p><strong>Distance: </strong>9.8-mile circuit\u00a0hike<br /> <strong>Difficulty: </strong>Very Strenuous (explanation of our <a href=\"https://www.nps.gov/shen/planyourvisit/how-to-determine-hiking-difficulty.htm\">hiking difficulty scale</a>)<br /> <b>Hiking Time:\u00a0</b>8 hours 15 minutes<br /> <strong>Elevation Gain:\u00a0</strong>2,365 feet</p> <hr /> <p><strong>Hike Description\u00a0-\u00a0</strong><strong>From Riprap Parking</strong></p> <ol> <li>From the trailhead at the Riprap parking area (mile 90), follow the Appalachian Trail north.</li> <li>Turn left on Riprap Trail, continuing past Cavalry Rocks and Chimney Rocks.</li> <li>Turn left on Wildcat Ridge Trail.</li> <li>Take another left on the A.T. north, and return to your starting point.\u00a0</li> </ol> <p><br /> <strong>Hike Description - From Wildcat Ridge Parking</strong></p> <ol> <li>From the trailhead at the Wildcat Ridge parking area (mile 92.1), take the Wildcat Ridge Trail past its intersection with the Appalachian Trail.</li> <li>Turn right onto Riprap Trail.</li> <li>Take another right on the A.T. south.</li> <li>Turn left on Wildcat Ridge Trail to return to your starting point.</li> </ol> <hr />",
+      "reservationDescription": "",
+      "season": [
+        "Winter",
+        "Spring",
+        "Summer",
+        "Fall"
+      ],
+      "topics": [
+        {
+          "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417",
+          "name": "Trails"
+        }
+      ],
+      "durationDescription": "<p>The average hiking duration\u00a0does not take into consideration fitness, exploration, rest, contemplation, etc.</p>",
+      "arePetsPermitted": "true",
+      "timeOfDay": [],
+      "duration": "8-9 Hours",
+      "credit": "",
+      "relevanceScore": 1.0
+    },
+    {
+      "id": "66C91D0C-3808-4C64-ACBE-D8779F7E8A4B",
+      "url": "https://www.nps.gov/thingstodo/nicholson-hollow.htm",
+      "title": "Nicholson Hollow",
+      "shortDescription": "PARK BOUNDARY | An alternate option for visitors with pets who still wish to hike from the Old Rag parking area. This hike takes you through the Shenandoah Wilderness to Corbin Cabin, an old homesite built by a former resident, and features several stream crossings along the way.",
+      "images": [
+        {
+          "url": "https://www.nps.gov/common/uploads/cropped_image/A0CF9105-F16B-ABB5-2AA59B6491DAFFA9.jpg",
+          "credit": "",
+          "altText": "An old, decaying log building is shrouded in fog in the middle of the woods.",
+          "title": "Corbin Cabin Area",
+          "description": "",
+          "caption": "",
+          "crops": [
+            {
+              "aspectRatio": "1.78",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/primary/A0CF9105-F16B-ABB5-2AA59B6491DAFFA9.jpg"
+            },
+            {
+              "aspectRatio": "1",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/A0CF9105-F16B-ABB5-2AA59B6491DAFFA9.jpg"
+            }
+          ]
+        }
+      ],
+      "relatedParks": [
+        {
+          "states": "VA",
+          "parkCode": "shen",
+          "designation": "National Park",
+          "fullName": "Shenandoah National Park",
+          "url": "https://www.nps.gov/shen/index.htm",
+          "name": "Shenandoah"
+        }
+      ],
+      "relatedOrganizations": [],
+      "tags": [
+        "Shenandoah National Park",
+        "hiking"
+      ],
+      "latitude": "38.615822",
+      "longitude": "-78.350652",
+      "geometryPoiId": "",
+      "amenities": [],
+      "location": "Old Rag Parking Area (Park Boundary)",
+      "seasonDescription": "",
+      "accessibilityInformation": "<p>This trail does not meet ADA accessibility guidelines.</p>",
+      "isReservationRequired": "false",
+      "ageDescription": "",
+      "petsDescription": "<p>Pets must be on a leash no longer than 6 feet at all times.</p>",
+      "timeOfDayDescription": "",
+      "feeDescription": "<p>An entrance fee is required to get into Shenandoah National Park.</p>",
+      "age": "",
+      "arePetsPermittedWithRestrictions": "true",
+      "activities": [
+        {
+          "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA",
+          "name": "Hiking"
+        }
+      ],
+      "activityDescription": "",
+      "locationDescription": "<p><strong>Directions to Old Rag Parking from Sperryville</strong>: From Route 211, turn onto Route 522 and follow it south for 0.8-mile. Turn right on Route 231, follow 8 miles, turn right onto Route 601 and follow signs to the Old Rag parking area, approximately 3 miles.<br /> <strong>Directions to Old Rag Parking from Madison</strong>: From Route 29 Business, turn onto Route 231 and follow it for 12.8 miles. Turn left onto Route 602. Follow signs for the parking area. Old Rag parking is approximately 3 miles from the turn onto Route 602.</p>",
+      "doFeesApply": "false",
+      "longDescription": "<p>An alternate option for visitors with pets who still wish to hike from the Old Rag parking area. This hike takes you through the Shenandoah Wilderness to Corbin Cabin, an old homesite built by a former resident, and features several stream crossings along the way. There are several stream crossings on this hike.</p> <hr /> <p><strong>Distance: </strong>8-mile round trip\u00a0hike<br /> <strong>Difficulty: </strong>Moderately Strenuous\u00a0(<a href=\"https://www.nps.gov/shen/planyourvisit/how-to-determine-hiking-difficulty.htm\">hiking difficulty scale</a>)<br /> <b>Hiking Time: </b>7\u00a0hours<br /> <strong>Elevation Gain:\u00a0</strong>1,240 feet</p> <hr /> <p><strong>Hike Description\u00a0</strong></p> <ol> <li>From the Old Rag parking area on the Park boundary, look for the Nicholson Hollow Trail concrete marker\u00a0across the road.</li> <li>Follow the Nicholson Hollow Trail to Corbin Cabin and retrace your steps to return.</li> </ol> <hr />",
+      "reservationDescription": "",
+      "season": [
+        "Winter",
+        "Spring",
+        "Summer",
+        "Fall"
+      ],
+      "topics": [
+        {
+          "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417",
+          "name": "Trails"
+        }
+      ],
+      "durationDescription": "<p>The average hiking duration does not take into consideration fitness, exploration, rest, contemplation, etc.</p>",
+      "arePetsPermitted": "true",
+      "timeOfDay": [],
+      "duration": "6-7 Hours",
+      "credit": "",
+      "relevanceScore": 1.0
+    },
+    {
+      "id": "6310F4F6-5370-4451-8851-4A455DC8C87B",
+      "url": "https://www.nps.gov/thingstodo/knob-mountain-jeremys-run.htm",
+      "title": "Knob Mountain - Jeremys Run",
+      "shortDescription": "Elkwallow Wayside (mile 24) | This hike goes around a beautiful area of the Park featuring one of the most picturesque streams in Shenandoah. The majority of this hike is in the Shenandoah Wilderness.",
+      "images": [
+        {
+          "url": "https://www.nps.gov/common/uploads/cropped_image/9E2FFB59-D93B-2B81-B396308F9F571867.jpg",
+          "credit": "",
+          "altText": "A mountain dusted with snow is seen in the background of a pine tree from an overlook.",
+          "title": "Jeremys Run Overlook",
+          "description": "",
+          "caption": "",
+          "crops": [
+            {
+              "aspectRatio": "1.78",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/primary/9E2FFB59-D93B-2B81-B396308F9F571867.jpg"
+            },
+            {
+              "aspectRatio": "1",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/9E2FFB59-D93B-2B81-B396308F9F571867.jpg"
+            }
+          ]
+        }
+      ],
+      "relatedParks": [
+        {
+          "states": "VA",
+          "parkCode": "shen",
+          "designation": "National Park",
+          "fullName": "Shenandoah National Park",
+          "url": "https://www.nps.gov/shen/index.htm",
+          "name": "Shenandoah"
+        }
+      ],
+      "relatedOrganizations": [],
+      "tags": [
+        "hiking",
+        "Shenandoah National Park"
+      ],
+      "latitude": "38.738712",
+      "longitude": "-78.309301",
+      "geometryPoiId": "",
+      "amenities": [],
+      "location": "North District (Mile 24)",
+      "seasonDescription": "",
+      "accessibilityInformation": "<p>This trail does not meet ADA accessibility guidelines.</p>",
+      "isReservationRequired": "false",
+      "ageDescription": "",
+      "petsDescription": "<p>Pets must be on a leash no longer than 6 feet at all times.</p>",
+      "timeOfDayDescription": "",
+      "feeDescription": "<p>An entrance fee is required to get into Shenandoah National Park.</p>",
+      "age": "",
+      "arePetsPermittedWithRestrictions": "true",
+      "activities": [
+        {
+          "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA",
+          "name": "Hiking"
+        }
+      ],
+      "activityDescription": "",
+      "locationDescription": "<p>The trailhead for this hike is accessed from the Elkwallow Wayside parking lot.</p>",
+      "doFeesApply": "false",
+      "longDescription": "<p>Starting at Elkwallow Wayside, this hike goes around a beautiful area of the Park featuring one of the most picturesque streams in Shenandoah. The majority of this hike is in the Shenandoah Wilderness.</p> <hr /> <p><strong>Distance: </strong>6.0-mile circuit\u00a0hike<br /> <strong>Difficulty: </strong>Moderately Strenuous (<a href=\"https://www.nps.gov/shen/planyourvisit/how-to-determine-hiking-difficulty.htm\">hiking difficulty scale</a>)<br /> <b>Hiking Time:\u00a0</b>7 hours 30 minutes<br /> <strong>Elevation Gain:\u00a0</strong>1,303\u00a0feet</p> <hr /> <p><strong>Hike Description</strong></p> <ol> <li>From the parking lot at Elkwallow Wayside (mile 24), take the Appalachian Trail (white-blazed) to its junction with Jeremys Run Trail (blue-blazed).</li> <li>The A.T. goes sharply left here, but stay straight onto Jeremys Run Upper Trail.</li> <li>Take a right onto the Knob Mountain Cutoff Trail.</li> <li>Take another right on Knob Mountain Trail (yellow-blazed). Follow it to Mathews Arm Campground registration station.</li> <li>Take the Elkwallow Trail back to your starting point at Elkwallow\u00a0Wayside.</li> </ol>",
+      "reservationDescription": "",
+      "season": [
+        "Winter",
+        "Spring",
+        "Summer",
+        "Fall"
+      ],
+      "topics": [
+        {
+          "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417",
+          "name": "Trails"
+        }
+      ],
+      "durationDescription": "<p>The average hike duration does not take into consideration fitness, exploration, rest, contemplation, etc.</p>",
+      "arePetsPermitted": "true",
+      "timeOfDay": [],
+      "duration": "7-8 Hours",
+      "credit": "",
+      "relevanceScore": 1.0
+    },
+    {
+      "id": "02424F64-383F-476E-BADA-C04E4D710D21",
+      "url": "https://www.nps.gov/thingstodo/hazel-river-falls.htm",
+      "title": "Hazel River Falls",
+      "shortDescription": "Meadow Spring Parking Area (mile 33.5) | A trail that leads you into the Shenandoah Wilderness to an exceptional waterfall.",
+      "images": [
+        {
+          "url": "https://www.nps.gov/common/uploads/cropped_image/D881B28D-FC82-131F-872C18A074CBAA38.jpg",
+          "credit": "",
+          "altText": "An orange sunrise behind the silhouette of a tree at an overlook.",
+          "title": "Hazel Mountain Overlook",
+          "description": "",
+          "caption": "",
+          "crops": [
+            {
+              "aspectRatio": "1.78",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/primary/D881B28D-FC82-131F-872C18A074CBAA38.jpg"
+            },
+            {
+              "aspectRatio": "1",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/D881B28D-FC82-131F-872C18A074CBAA38.jpg"
+            }
+          ]
+        }
+      ],
+      "relatedParks": [
+        {
+          "states": "VA",
+          "parkCode": "shen",
+          "designation": "National Park",
+          "fullName": "Shenandoah National Park",
+          "url": "https://www.nps.gov/shen/index.htm",
+          "name": "Shenandoah"
+        }
+      ],
+      "relatedOrganizations": [],
+      "tags": [
+        "hiking",
+        "waterfall",
+        "Shenandoah National Park"
+      ],
+      "latitude": "",
+      "longitude": "",
+      "geometryPoiId": "",
+      "amenities": [],
+      "location": "Central District (Mile 33.5)",
+      "seasonDescription": "",
+      "accessibilityInformation": "<p>This trail does not meet ADA accessibility guidelines.</p>",
+      "isReservationRequired": "false",
+      "ageDescription": "",
+      "petsDescription": "<p>Pets must be on a leash no longer than 6 feet at all times.</p>",
+      "timeOfDayDescription": "",
+      "feeDescription": "<p>An entrance fee is required to get into Shenandoah National Park.</p>",
+      "age": "",
+      "arePetsPermittedWithRestrictions": "true",
+      "activities": [
+        {
+          "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA",
+          "name": "Hiking"
+        }
+      ],
+      "activityDescription": "",
+      "locationDescription": "<p>The trailhead for this hike is located at the Meadow Spring parking area.</p>",
+      "doFeesApply": "false",
+      "longDescription": "<p>A trail that leads you into the Shenandoah Wilderness to an exceptional waterfall.</p> <hr /> <p><strong>Distance: </strong>5.3-mile round trip\u00a0hike<br /> <strong>Difficulty: </strong>Moderate\u00a0(<a href=\"https://www.nps.gov/shen/planyourvisit/how-to-determine-hiking-difficulty.htm\">hiking difficulty scale</a>)<br /> <b>Hiking Time:\u00a0</b>5 hours<br /> <strong>Elevation Gain:\u00a0</strong>1,070\u00a0feet</p> <hr /> <p><strong>Hike Description</strong></p> <ol> <li>From Meadow Spring Parking Area (mile 33.5), take the yellow-blazed Hazel Mountain Trail past the Buck Ridge Trail.</li> <li>At the fork, go left onto the yellow-blazed White Rocks Trail.</li> <li>At the next trailpost, go right and continue to\u00a0two small waterfalls.</li> <li>Turn around and retrace your steps back to the parking area.\u00a0</li> </ol>",
+      "reservationDescription": "",
+      "season": [
+        "Winter",
+        "Spring",
+        "Summer",
+        "Fall"
+      ],
+      "topics": [
+        {
+          "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417",
+          "name": "Trails"
+        }
+      ],
+      "durationDescription": "<p>The average hike duration does not take into consideration fitness, exploration, rest, contemplation, etc.</p>",
+      "arePetsPermitted": "true",
+      "timeOfDay": [],
+      "duration": "5-6 Hours",
+      "credit": "",
+      "relevanceScore": 1.0
+    },
+    {
+      "id": "64172DEC-915E-4F31-9FCA-DEB77FB9A026",
+      "url": "https://www.nps.gov/thingstodo/chimney-rock.htm",
+      "title": "Chimney Rock",
+      "shortDescription": "Riprap Parking Area (mile 90) | An out-and-back hike into the Shenandoah Wilderness ending at Chimney Rock, an excellent viewpoint with some very interesting geological features.",
+      "images": [
+        {
+          "url": "https://www.nps.gov/common/uploads/cropped_image/19ADC95A-EFA3-FB45-061592EC4C3974C0.jpg",
+          "credit": "",
+          "altText": "A color photograph of a woman sitting on a rock atop a mountain looking to the side.",
+          "title": "Riprap (Chimney Rocks)",
+          "description": "",
+          "caption": "",
+          "crops": [
+            {
+              "aspectRatio": "1.78",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/primary/19ADC95A-EFA3-FB45-061592EC4C3974C0.jpg"
+            },
+            {
+              "aspectRatio": "1",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/19ADC95A-EFA3-FB45-061592EC4C3974C0.jpg"
+            }
+          ]
+        }
+      ],
+      "relatedParks": [
+        {
+          "states": "VA",
+          "parkCode": "shen",
+          "designation": "National Park",
+          "fullName": "Shenandoah National Park",
+          "url": "https://www.nps.gov/shen/index.htm",
+          "name": "Shenandoah"
+        }
+      ],
+      "relatedOrganizations": [],
+      "tags": [
+        "hiking",
+        "Shenandoah National Park",
+        "geology"
+      ],
+      "latitude": "38.177746",
+      "longitude": "-78.765162",
+      "geometryPoiId": "",
+      "amenities": [],
+      "location": "South District (Mile 90)",
+      "seasonDescription": "",
+      "accessibilityInformation": "<p>This trail does not meet ADA accessibility guidelines.</p>",
+      "isReservationRequired": "false",
+      "ageDescription": "",
+      "petsDescription": "<p>Pets must be on a leash no longer than 6 feet at all times.</p>",
+      "timeOfDayDescription": "",
+      "feeDescription": "<p>An entrance fee is required to get into Shenandoah National Park.</p>",
+      "age": "",
+      "arePetsPermittedWithRestrictions": "true",
+      "activities": [
+        {
+          "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA",
+          "name": "Hiking"
+        }
+      ],
+      "activityDescription": "",
+      "locationDescription": "<p>The trailhead for this hike is located at the Riprap parking area.</p>",
+      "doFeesApply": "false",
+      "longDescription": "<p>An out-and-back hike into the Shenandoah Wilderness ending at Chimney Rock, an excellent viewpoint with some very interesting geological features.</p> <hr /> <p><strong>Distance: </strong>3.4-mile circuit\u00a0hike<br /> <strong>Difficulty: </strong>Moderate (explanation of our <a href=\"https://www.nps.gov/shen/planyourvisit/how-to-determine-hiking-difficulty.htm\">hiking difficulty scale</a>)<br /> <b>Hiking Time: </b>2\u00a0hours 30\u00a0minutes<br /> <strong>Elevation Gain:\u00a0</strong>830 feet</p> <hr /> <p><strong>Hike Description</strong></p> <ol> <li>\u00a0From the Riprap Parking Area (mile 90), take the Appalachian Trail north.</li> <li>Turn left onto the Riprap Trail.</li> <li>After a series of switchbacks, you\u2019ll see a viewpoint on your right. Further on, you\u2019ll see Calvary Rocks on left, and then, where the trail makes a sharp left, Chimney Rock stands alone across the gorge to the right.</li> <li>Turn around, and retrace your steps to return to the parking area.</li> </ol>",
+      "reservationDescription": "",
+      "season": [
+        "Winter",
+        "Spring",
+        "Summer",
+        "Fall"
+      ],
+      "topics": [
+        {
+          "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417",
+          "name": "Trails"
+        }
+      ],
+      "durationDescription": "<p>The average hike duration does not take into consideration fitness, exploration, rest, contemplation, etc.</p>",
+      "arePetsPermitted": "true",
+      "timeOfDay": [],
+      "duration": "2-3 Hours",
+      "credit": "",
+      "relevanceScore": 1.0
+    },
+    {
+      "id": "29502CBF-07CB-4109-9B69-7E5B7169604C",
+      "url": "https://www.nps.gov/thingstodo/cedar-run-whiteoak-circuit.htm",
+      "title": "Cedar Run - Whiteoak Circuit",
+      "shortDescription": "Hawksbill Gap Parking Area (mile 45.6) | This hike is very challenging, although those who do it are rewarded with exceptional cascades and waterfalls. You will also hike through the Shenandoah Wilderness along the Cedar Run Trail.",
+      "images": [
+        {
+          "url": "https://www.nps.gov/common/uploads/cropped_image/9A4ADE04-D7A0-6EDB-5CBD68C488854030.jpg",
+          "credit": "",
+          "altText": "A bridge over a mountain creek.",
+          "title": "Whiteoak Canyon",
+          "description": "",
+          "caption": "",
+          "crops": [
+            {
+              "aspectRatio": "1.78",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/primary/9A4ADE04-D7A0-6EDB-5CBD68C488854030.jpg"
+            },
+            {
+              "aspectRatio": "1",
+              "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/9A4ADE04-D7A0-6EDB-5CBD68C488854030.jpg"
+            }
+          ]
+        }
+      ],
+      "relatedParks": [
+        {
+          "states": "VA",
+          "parkCode": "shen",
+          "designation": "National Park",
+          "fullName": "Shenandoah National Park",
+          "url": "https://www.nps.gov/shen/index.htm",
+          "name": "Shenandoah"
+        }
+      ],
+      "relatedOrganizations": [],
+      "tags": [
+        "hiking",
+        "waterfall",
+        "Shenandoah National Park"
+      ],
+      "latitude": "38.555974",
+      "longitude": "-78.38656",
+      "geometryPoiId": "",
+      "amenities": [],
+      "location": "Central District (Mile 45.6)",
+      "seasonDescription": "",
+      "accessibilityInformation": "<p>This trail does not meet ADA accessibility guidelines.</p>",
+      "isReservationRequired": "false",
+      "ageDescription": "",
+      "petsDescription": "<p>Pets must be on a leash no longer than 6 feet at all times.</p>",
+      "timeOfDayDescription": "",
+      "feeDescription": "<p>An entrance fee is required to get into Shenandoah National Park.</p>",
+      "age": "",
+      "arePetsPermittedWithRestrictions": "true",
+      "activities": [
+        {
+          "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA",
+          "name": "Hiking"
+        }
+      ],
+      "activityDescription": "",
+      "locationDescription": "<p>The trailhead for this hike is located at the Hawksbill Gap parking area.</p>",
+      "doFeesApply": "false",
+      "longDescription": "<p>This hike is very challenging, although those who do it are rewarded with exceptional cascades and waterfalls. You will also hike through the Shenandoah Wilderness along the Cedar Run Trail. Be prepared for several stream crossings.</p> <hr /> <p><strong>Distance: </strong>8.1-mile round trip\u00a0hike<br /> <strong>Difficulty: </strong>Very strenuous\u00a0(<a href=\"https://www.nps.gov/shen/planyourvisit/how-to-determine-hiking-difficulty.htm\">hiking difficulty scale</a>)<br /> <b>Hiking Time:\u00a0</b>7 hours<br /> <strong>Elevation Gain:\u00a0</strong>2,794\u00a0feet</p> <hr /> <p><strong>Hike Description</strong></p> <ol> <li>From the Hawksbill Gap Parking Area (mile 45.6), descend via the Cedar Run Trail.</li> <li>At the bottom of the drainage, go\u00a0left on the Whiteoak Canyon Trail.</li> <li>After having passed six waterfalls on your ascent, you will come to an intersection with the Whiteoak Canyon Fire Road/Horse Trail. Turn\u00a0left.</li> <li>Follow the road to the Skyland-Big Meadows Horse Trail.Turn left once more to return to the parking area</li> </ol>",
+      "reservationDescription": "",
+      "season": [
+        "Winter",
+        "Spring",
+        "Summer",
+        "Fall"
+      ],
+      "topics": [
+        {
+          "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417",
+          "name": "Trails"
+        }
+      ],
+      "durationDescription": "<p>The average hike duration does not take into consideration fitness, exploration, rest, contemplation, etc.</p>",
+      "arePetsPermitted": "true",
+      "timeOfDay": [],
+      "duration": "6-7 Hours",
+      "credit": "",
+      "relevanceScore": 1.0
+    }
+  ]
+}
