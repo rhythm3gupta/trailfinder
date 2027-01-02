@@ -1,0 +1,525 @@
+[
+  {
+    "id": "33074D0F-E40E-46BA-9D39-41683BED788C",
+    "url": "https://www.nps.gov/thingstodo/old-rag-circuit.htm",
+    "title": "Old Rag Circuit",
+    "shortDescription": "PARK BOUNDARY | Visitors must obtain an Old Rag day-use ticket in advance of this hike. Pets are not allowed. Old Rag is a popular, very strenuous hike with sweeping views and several scrambles across large rocks. This route starts from the Old Rag parking area on the boundary of the Park.",
+    "relatedParks": [
+      {
+        "states": "VA",
+        "parkCode": "shen",
+        "designation": "National Park",
+        "fullName": "Shenandoah National Park",
+        "url": "https://www.nps.gov/shen/index.htm",
+        "name": "Shenandoah"
+      }
+    ],
+    "relatedOrganizations": [],
+    "tags": [
+      "Shenandoah National Park",
+      "hiking",
+      "rock scramble"
+    ],
+    "latitude": "38.570415",
+    "longitude": "-78.300322",
+    "geometryPoiId": "",
+    "amenities": [],
+    "location": "Central District (Park Boundary)",
+    "seasonDescription": "",
+    "accessibilityInformation": "<p>Although pets are not allowed on the Ridge and Saddle Trails, service animals are welcome.</p>",
+    "isReservationRequired": "true",
+    "ageDescription": "",
+    "petsDescription": "<p>Pets are prohibited on the Ridge, Saddle,\u00a0and Ridge Access trails, as well as the section between Post Office Junction and Old Rag Shelter.</p>",
+    "timeOfDayDescription": "",
+    "feeDescription": "<p>You must purchase a $1\u00a0<a href=\"https://www.nps.gov/shen/planyourvisit/faqs-oldrag.htm\">Old Rag day-use ticket</a>\u00a0prior to going on this\u00a0hike. A <a href=\"https://www.nps.gov/shen/planyourvisit/fees.htm\">Park entrance pass</a> is also required.</p>",
+    "age": "",
+    "arePetsPermittedWithRestrictions": "false",
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA",
+        "name": "Hiking"
+      }
+    ],
+    "activityDescription": "",
+    "locationDescription": "<p><strong>Directions to Old Rag Parking from Sperryville:\u00a0</strong>From Route 211, turn onto Route 522 and follow it south for 0.8-mile. Turn right on Route 231, follow 8 miles, turn right onto Route 601 and follow signs to the Old Rag parking area, approximately 3 miles.<br /> <strong>Directions to Old Rag Parking from Madison:\u00a0</strong>From Route 29 Business, turn onto Route 231 and follow it for 12.8 miles. Turn left onto Route 602. Follow signs for the parking area. Old Rag parking is approximately 3 miles from the turn onto Route 602.</p>",
+    "doFeesApply": "true",
+    "longDescription": "<p><em>From March 1 - November 30, visitors to Old Rag Mountain, including hikers on the Saddle, Ridge, and Ridge Access trails, will need to obtain an Old Rag day-use ticket in advance, in addition to a Park entrance pass.\u00a0Find out more information on our\u00a0</em><a href=\"https://www.nps.gov/shen/planyourvisit/faqs-oldrag.htm\">Old Rag day-use ticket FAQ</a><em>\u00a0page.</em></p> <hr /> <p>Pets are <strong>not\u00a0</strong>allowed on this hike. Featuring an\u00a0adventurous rock scramble\u00a0and a 360-degree view that makes you feel like you're on top of the world,\u00a0there's no wonder why Old Rag is the most popular destination in Shenandoah National Park. While highly rewarding, hiking to the summit is also very physically demanding and can be dangerous if you have not planned properly, so be sure to check out our <a href=\"https://www.nps.gov/places/old-rag.htm\">Old Rag planning guide</a> before you lace up your boots!\u00a0</p> <hr /> <p><strong>Distance: </strong>9.4-mile circuit\u00a0hike<br /> <strong>Difficulty: </strong>Very Strenuous\u00a0(<a href=\"https://www.nps.gov/shen/planyourvisit/how-to-determine-hiking-difficulty.htm\">hiking difficulty scale</a>)<br /> <b>Hiking Time: </b>7\u00a0hours 30\u00a0minutes<br /> <strong>Elevation Gain:\u00a0</strong>2,348\u00a0feet</p> <hr /> <p><strong>Hike Description</strong></p> <ol> <li>From the Old Rag parking area at the Park boundary, take the blue-blazed Ridge Trail.</li> <li>Continue along the Ridge Trail, across the rock scramble and descend on the Saddle Trail (blue-blazed), which becomes a fire road after you pass Old Rag Shelter.</li> <li>At the T-intersection, go right and immediately right again at the fork onto Weakley Hollow Fire Road (yellow-blazed).</li> <li>Turn right onto the Ridge Access Trail and then left onto the Ridge Trail to return to your starting point.</li> </ol> <hr />",
+    "reservationDescription": "<p>You must purchase an\u00a0<a href=\"https://www.nps.gov/shen/planyourvisit/faqs-oldrag.htm\">Old Rag day-use ticket</a>\u00a0prior to going on this\u00a0hike.</p>",
+    "season": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417",
+        "name": "Trails"
+      }
+    ],
+    "durationDescription": "<p>The average hiking duration does not take into consideration fitness, exploration, rest, contemplation, etc.</p>",
+    "arePetsPermitted": "true",
+    "timeOfDay": [],
+    "duration": "7-8 Hours",
+    "credit": "",
+    "relevanceScore": 1.0
+  },
+  {
+    "id": "B14E6F7A-B0BF-4A90-85D4-FFD4CBCB2460",
+    "url": "https://www.nps.gov/thingstodo/stony-man.htm",
+    "title": "Stony Man",
+    "shortDescription": "MILE 41.7 | Pets are not allowed on this hike. This enjoyable hike brings you to an outstanding view of the Shenandoah Valley, Massanutten Mountain, and beyond.",
+    "relatedParks": [
+      {
+        "states": "VA",
+        "parkCode": "shen",
+        "designation": "National Park",
+        "fullName": "Shenandoah National Park",
+        "url": "https://www.nps.gov/shen/index.htm",
+        "name": "Shenandoah"
+      }
+    ],
+    "relatedOrganizations": [],
+    "tags": [
+      "Shenandoah National Park",
+      "hiking"
+    ],
+    "latitude": "38.593098",
+    "longitude": "-78.375422",
+    "geometryPoiId": "",
+    "amenities": [],
+    "location": "Central District (Mile 41.7)",
+    "seasonDescription": "",
+    "accessibilityInformation": "<p>Although pets are not allowed on the Stony Man Trail, service animals are welcome.\u00a0This trail does not meet ADA accessibility guidelines.</p>",
+    "isReservationRequired": "false",
+    "ageDescription": "",
+    "petsDescription": "<p>Pets are not allowed on Stony Man Trail.</p>",
+    "timeOfDayDescription": "",
+    "feeDescription": "<p>An entrance fee is required to get into Shenandoah National Park.</p>",
+    "age": "",
+    "arePetsPermittedWithRestrictions": "false",
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA",
+        "name": "Hiking"
+      }
+    ],
+    "activityDescription": "",
+    "locationDescription": "<p>The trailhead for this hike is located at the Stony Man parking area.\u00a0</p>",
+    "doFeesApply": "false",
+    "longDescription": "<p>Pets are<strong> not </strong>allowed on this hike. This enjoyable hike brings you to an outstanding view of the Shenandoah Valley, Massanutten Mountain, and beyond.</p> <hr /> <p><strong>Distance: </strong>1.6-mile round trip\u00a0hike<br /> <strong>Difficulty: </strong>Easiest\u00a0(<a href=\"https://www.nps.gov/shen/planyourvisit/how-to-determine-hiking-difficulty.htm\">hiking difficulty scale</a>)<br /> <b>Hiking Time:\u00a0</b>1 hours<br /> <strong>Elevation Gain:\u00a0</strong>340\u00a0feet</p> <hr /> <p><strong>Hike Description\u00a0</strong></p> <ol> <li>From the Stony Man parking area (mile 41.7), take the Appalachian Trail (A.T.) to the trail post.</li> <li>Continue on the blue-blazed Stony Man Trail to the viewpoint.</li> <li>Then continue on the Stony Man Trail to its intersection with the A.T. and retrace your steps to your starting point.\u00a0</li> </ol> <hr />",
+    "reservationDescription": "",
+    "season": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417",
+        "name": "Trails"
+      }
+    ],
+    "durationDescription": "<p>The average hiking duration does not take into consideration fitness, exploration, rest, contemplation, etc.</p>",
+    "arePetsPermitted": "false",
+    "timeOfDay": [],
+    "duration": "1-2 Hours",
+    "credit": "",
+    "relevanceScore": 1.0
+  },
+  {
+    "id": "EC9670CE-37D0-46D2-9EB2-6717812638AE",
+    "url": "https://www.nps.gov/thingstodo/hike-the-rim-trail.htm",
+    "title": "Hike the Rim Trail",
+    "shortDescription": "This page highlights the Rim Trail at Walnut Canyon National Monument.",
+    "relatedParks": [
+      {
+        "states": "AZ",
+        "parkCode": "waca",
+        "designation": "National Monument",
+        "fullName": "Walnut Canyon National Monument",
+        "url": "https://www.nps.gov/waca/index.htm",
+        "name": "Walnut Canyon"
+      }
+    ],
+    "relatedOrganizations": [],
+    "tags": [
+      "hiking",
+      "Ancestral Puebloans",
+      "Ancestral Pueblo dwellings",
+      "cliff dwellings",
+      "Ancestral Pueblo farming"
+    ],
+    "latitude": "35.171575551197805",
+    "longitude": "-111.50941282881641",
+    "geometryPoiId": "602ce3b0-c1f3-448e-be3d-ef510c2d7732",
+    "amenities": [],
+    "location": "Rim Trail Trailhead",
+    "seasonDescription": "",
+    "accessibilityInformation": "The Rim Trail is accessible to the first overlook, which is 150 feet down the trail. Beyond that point, it does not fully meet ADA accessibility standards, as the grade of the trail is slightly steeper than ADA standards. The trail is partially paved with StayLock and relatively flat.",
+    "isReservationRequired": "true",
+    "ageDescription": "",
+    "petsDescription": "Leashed pets are welcome on the Rim Trail. For more information about pets at Walnut Canyon, visit\u00a0<a href=\"https://www.nps.gov/waca/planyourvisit/pets.htm\">Pets - Walnut Canyon National Monument (U.S. National Park Service)</a>",
+    "timeOfDayDescription": "Walnut Canyon National Monument is open daily (except Thanksgiving afternoon, and all day on Christmas and New Year's Day) from 9:00 am - 5:00 pm. Access to the Island Trail closes daily at 4:00 pm. Access to the Rim Trail closes at 4:30 pm. All visitors must exit the park before the gates are locked at 5:00 pm.\u00a0",
+    "feeDescription": "There is a $25 per vehicle entrance fee at Walnut Canyon National Monument. Valid America the Beautiful Passes cover all occupants in one private vehicle. From more information on entrance fees, please visit\u00a0<a href=\"https://www.nps.gov/waca/planyourvisit/fees.htm\">Fees & Passes - Walnut Canyon National Monument (U.S. National Park Service)</a>",
+    "age": "",
+    "arePetsPermittedWithRestrictions": "false",
+    "activities": [
+      {
+        "id": "1",
+        "name": "Front-Country Hiking"
+      }
+    ],
+    "activityDescription": "The Rim Trail at Walnut Canyon National Monument provides beautiful panoramic views of the canyon, opportunities to see the cliff dwellings from a distance, the chance to hike in the pinion/juniper forest, and view and learn about a partially re-constructed pueblo and pithouse.",
+    "locationDescription": "The Rim Trail begins next to the Walnut Canyon Visitor Center.\u00a0",
+    "doFeesApply": "true",
+    "longDescription": "The Rim Trail at Walnut Canyon National Monument provides beautiful panoramic views of the canyon, opportunities to see the cliff dwellings from a distance, the chance to hike in the pinion/juniper forest, and view and learn about a partially re-constructed pueblo and pithouse.<br /> <br /> The trail is\u00a00.75 miles (1.2 km) round trip. On average it takes 20-30 minutes to complete. The trail is mostly flat, and an easy walk.\u00a0<br /> <br /> Access to the Rim Trail is available daily (except for Thanksgiving Day afternoon, and all day on Christmas and New Year's Day) from 9:00 am - 4:30 pm. Hikers must begin the trail by 4:30 pm, and exit the park by 5:00 pm when the gates are locked for the evening.\u00a0<br /> <br /> The Rim Trail meets ADA accessibility standards to the first overlook, which is 150 feet down the trail. Beyond that point, it does not fully meet ADA accessibility standards, as the grade of the trail is slightly steeper than permitted. The trail is partially paved with StayLock and relatively flat.<br /> <br /> Please stay on designated trails when hiking at Walnut Canyon National Monument. Off trail travel is prohibited. By staying on the trail, you can help protect sensitive cultural sites, and important habitat.\u00a0",
+    "reservationDescription": "No reservations are necessary to enter Walnut Canyon.\u00a0",
+    "season": [],
+    "topics": [
+      {
+        "id": "1BB3530D-EB23-4F5B-81A2-093377E126BE",
+        "name": "Cliff Dwellings"
+      },
+      {
+        "id": "1F833C99-A75D-4F9E-9256-B96523485466",
+        "name": "Farming and Agriculture"
+      },
+      {
+        "id": "F0F97E32-2F29-41B4-AF98-9FBE8DAB36B1",
+        "name": "Geology"
+      },
+      {
+        "id": "A1BAF33E-EA84-4608-A888-4CEE9541F027",
+        "name": "Native American Heritage"
+      }
+    ],
+    "durationDescription": "The trail is\u00a00.75 miles (1.2 km) round trip. On average it takes 20-30 minutes to complete. The trail is mostly flat, and an easy walk.\u00a0",
+    "arePetsPermitted": "true",
+    "timeOfDay": [],
+    "duration": "",
+    "credit": "",
+    "relevanceScore": 1.0
+  },
+  {
+    "id": "6280BBDC-9666-467A-98D6-C4D78E2E4BBD",
+    "url": "https://www.nps.gov/thingstodo/hike-to-mount-wittenberg-from-sky-trailhead.htm",
+    "title": "Hike to Mount Wittenberg from the Sky Trailhead",
+    "shortDescription": "This hike provides the easiest route\u00a0to Mount Wittenberg, the highest point on the Point Reyes Peninsula at 1407 feet (426 meters) in elevation. Allow ten minutes driving time from Bear Valley to the Sky Trailhead, which is located along Limantour Road.",
+    "relatedParks": [
+      {
+        "states": "CA",
+        "parkCode": "pore",
+        "designation": "National Seashore",
+        "fullName": "Point Reyes National Seashore",
+        "url": "https://www.nps.gov/pore/index.htm",
+        "name": "Point Reyes"
+      },
+      {
+        "states": "VA",
+        "parkCode": "shen",
+        "designation": "National Park",
+        "fullName": "Shenandoah National Park",
+        "url": "https://www.nps.gov/shen/index.htm",
+        "name": "Shenandoah"
+      }
+    ],
+    "relatedOrganizations": [],
+    "tags": [
+      "Point reyes",
+      "Point Reyes National Seashore",
+      "Phillip Burton Wilderness",
+      "hiking",
+      "mount wittenberg",
+      "Sky Trailhead",
+      "sky trail",
+      "Horse Trail",
+      "Z Ranch Trail",
+      "Mount Wittenberg Trail",
+      "Sky Camp",
+      "Sky Campground",
+      "z ranch",
+      "one to three hour hike",
+      "forested trail"
+    ],
+    "latitude": "38.0548673921",
+    "longitude": "-122.838030892",
+    "geometryPoiId": "9b6add19-7e4b-4927-8efd-fa067a864e06",
+    "amenities": [],
+    "location": "Sky Trailhead along Limantour Road, Point Reyes National Seashore",
+    "seasonDescription": "<h2>Winter</h2> <p>The heaviest rainfall occurs in the winter months. Come prepared for rain and drizzle to possibly last for several days. In between winter rains, it is often sunny, calm, and cool.</p> <h2>Spring</h2> <p>Most spring days are windy. Expect cool temperatures in March. By late May and early June, temperatures can be quite pleasant.</p> <h2>Summer</h2> <p>Although there is very little rain during summer months, there is often dense fog, which tends to burn off by mid-day. Afternoons are often sunny and warm to hot with a light breeze.</p> <h2>Fall</h2> <p>Point Reyes experience some of the clearest days in late September, October, and early November. The occasional storm will start rolling through in late October, bringing clouds, wind, and rain. The strongest winds occur in November and December during occasional southerly gales.</p>",
+    "accessibilityInformation": "<p>The Sky Trail is an old ranch road and its northern 1.4 miles (2.2 km) is maintained as a service road for NPS vehicles to drive to Sky Campground. So, this section of the route tends to be at least 8 feet (2.4 meters) wide with a substrate of dirt and gravel. The Sky Trail from its trailhead to Sky Campground is open to bicycles, strollers, and other wheeled devices. But, since this is also one of the steeper sections of the route, with a change in elevation of about 350 feet (106 meters), it may be challenging for someone in a wheelchair without assistance. The other sections of trail along this hike also follow the routes of old ranch roads, but these sections are not maintained as roadways and have largely become single-track trails that may be only a two feet (60 cm) wide in places. Wheeled devices, such as bicycles and strollers, are prohibited on these other trails. Wheelchairs are permitted on these other trails, but none of these trails meet the criteria for being accessible.</p>",
+    "isReservationRequired": "false",
+    "ageDescription": "<p>All ages.</p>",
+    "petsDescription": "<p>Pets are prohibited on the Sky, Mount Wittenberg, Z Ranch, and Horse trails. Visit the park's <a href=\"https://www.nps.gov/pore/planyourvisit/pets.htm\">Pets</a> page to learn where pets are welcome at Point Reyes National Seashore.</p>",
+    "timeOfDayDescription": "<p>Point Reyes National Seashore is open daily for day-hiking from 6 am to midnight. Overnight parking and camping is only permitted with a valid <a href=\"https://www.nps.gov/pore/planyourvisit/camping.htm\">backcountry camping</a> permit.</p>",
+    "feeDescription": "",
+    "age": "",
+    "arePetsPermittedWithRestrictions": "false",
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA",
+        "name": "Hiking"
+      }
+    ],
+    "activityDescription": "",
+    "locationDescription": "<p>After turning onto Limantour Road, look for the \"Sky Trail\" sign\u00a0after driving 3.4\u00a0miles (5.4 km). Turn left and park in the small lot at the trailhead. If this parking lot is full, park on the shoulder on the north side of the road.\u00a0Make sure that all tires are off the pavement and that no part of your vehicle is blocking the westbound lane of Limantour Road. Allow 10 minutes drive time from\u00a0Bear Valley\u00a0to the <a href=\"https://www.nps.gov/places/point-reyes-sky-trailhead.htm\">Sky Trailhead</a>.<br /> <a href=\"https://www.nps.gov/pore/planyourvisit/directions.htm\">Directions to Bear Valley</a><br /> <a href=\"https://www.nps.gov/pore/planyourvisit/directions_inpark_limantour.htm#skytrailhead\">Directions from Bear Valley to the Sky Trailhead</a></p>",
+    "doFeesApply": "false",
+    "longDescription": "<!--<p><span style=\"color:#990000;\"><strong>The Sky Trailhead Parking Lot and the Sky Trail from the trailhead to Sky Campground will be closed from Wednesday, September 18, 2024, through Wednesday, October 2, 2024,\u00a0for resurfacing and trailwork.</strong></span>\u00a0The parking lot and trailhead\u00a0will be fully closed with no overnight parking allowed to accommodate staging equipment and materials.\u00a0While work is performed on Sky Trail, equestrians and bicyclists must use alternate routes and hikers should also seek different paths. Visitors should also expect to see large trucks on Limatour Road and staging at the pullout across from the Sky Trailhead Parking Lot. Although the trailhead will be closed to parking for the duration of the project, the Sky Trail will be open to hikers on weekends.</p> <hr />--> <p><strong>Distance:</strong> 4.5 miles (7.2 km) roundtrip</p> <p>This hike provides the easiest route\u00a0to Mount Wittenberg, the highest point on the Point Reyes Peninsula at 1407 feet (426 meters) in elevation. There is only 750 feet (225 meters) in elevation gain from the <a href=\"https://www.nps.gov/places/point-reyes-sky-trailhead.htm\">Sky Trailhead</a>, as opposed to 1300 feet (400 meters) from the <a href=\"https://www.nps.gov/places/point-reyes-bear-valley-trailhead.htm\">Bear Valley Trailhead</a>\u00a0via the <a href=\"https://www.nps.gov/thingstodo/hike-to-mount-wittenberg-from-bear-valley.htm\">Mount Wittenberg Trail</a>. This hike is\u00a0mostly\u00a0within the <a href=\"https://www.nps.gov/pore/learn/wilderness.htm\">Phillip Burton Wilderness</a>. Please practice <a href=\"https://www.nps.gov/pore/planyourvisit/leavenotrace.htm\">Leave No Trace</a> principles.</p> <p>Start at the Sky Trailhead, which is located along Limantour Road. Follow the northern section of the Sky Trail, which has\u00a0some limited views of the ocean, through the woods for 0.8 (1.3 km) to the Horse Trail. Turn left and follow the Horse Trail for 0.4 miles (0.6 km) to the Z Ranch Trail and turn right. After 0.7 miles (1.1 km), the Z Ranch Trail brings you to the Z Ranch-Mount\u00a0Wittenberg trail junction.</p> <p>From this junction, the 0.3-mile-long (0.5-kilometer-long) Mount Wittenberg Summit Trail\u00a0leads, as its name suggests, to the summit of Mount\u00a0Wittenberg. The once unobstructed views from near the summit have, since 2000, become obstructed by dense Douglas fir thickets that sprouted shortly after the <a href=\"https://www.nps.gov/pore/learn/nature/wildlandfire_visionfire.htm\">1995 Vision Fire</a>. While the <a href=\"https://www.nps.gov/pore/learn/nature/wildlandfire_woodwardfire.htm\">2020 Woodward Fire</a> burned through much of the forest around Mount Wittenberg, the view-obstructing Douglas fir thickets were largely left unscathed.</p> <p>However, as one continues from the Z Ranch-Mount\u00a0Wittenberg trail junction along the 0.4.-mile-long (0.6-km-long) western leg of the Mount Wittenberg Trail to the junction of Sky and Meadow Trails, there are locations from which one may look west across the peninsula to the Pacific Ocean (weather dependent). From the Sky-Meadow trail junction, turn north on to the Sky Trail, which, in 0.5 miles (0.8 km)\u00a0leads past <a href=\"https://www.nps.gov/pore/planyourvisit/sky-campground.htm\">Sky Campground</a>, before returning to the trailhead 1.3 mile (2.1 km) later.</p> <p>Mount Wittenberg took its name from Peter and Newton Wittenberg, who are believed to be the first occupants of the Z Ranch in the early 1860s. The Z Ranch was located at the present-day Sky Campground. The Z Ranch was the highest elevation\u00a0ranch on the peninsula. All that remains of the ranch operation\u00a0are eucalyptus and cypress trees that were planted as wind breaks and the remains of a concrete pathway that leads to the old ranch spring.</p> <p>This route description alone is not a substitute for a trail map. Print out the Point Reyes National Seashore's <a href=\"https://www.nps.gov/pore/planyourvisit/upload/map_trailssouth.pdf\">South District trail map</a> (3,422 KB PDF) before your visit, or pick one up at the <a href=\"https://www.nps.gov/pore/planyourvisit/visitorcenters.htm#bearvalleyvc\">Bear Valley Visitor Center</a> on your way.</p> <p>Always check\u00a0<a href=\"https://www.nps.gov/pore/planyourvisit/conditions.htm\">current conditions</a>\u00a0before heading out into the park and familiarize yourself with <a href=\"https://www.nps.gov/pore/learn/management/lawsandpolicies.htm\">park regulations</a>. Please practice <a href=\"https://www.nps.gov/pore/planyourvisit/leavenotrace.htm\">Leave No Trace</a> principles.</p> <p>Visit the park's <a href=\"https://www.nps.gov/pore/planyourvisit/hiking.htm\">Hiking at Point Reyes National Seashore</a> page for hiking tips and information about trail etiquette and safety.</p> <p>Visit the park's\u00a0<a href=\"https://www.nps.gov/pore/planyourvisit/hiking_trail_advisories.htm\">Trail Advisories and Closures</a> page for current information about closed trails, trails blocked by trees, or other temporary hazards or advisories.</p>",
+    "reservationDescription": "",
+    "season": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417",
+        "name": "Trails"
+      }
+    ],
+    "durationDescription": "<p>Allow two to three hours to hike this route.</p>",
+    "arePetsPermitted": "false",
+    "timeOfDay": [
+      "Day",
+      "Dawn",
+      "Dusk"
+    ],
+    "duration": "2-3 Hours",
+    "credit": "",
+    "relevanceScore": 1.0
+  },
+  {
+    "id": "D2FE8E06-A582-45ED-B9F4-C595BBEDBFBE",
+    "url": "https://www.nps.gov/thingstodo/hike-to-bass-lake.htm",
+    "title": "Hike to Bass Lake",
+    "shortDescription": "Bass Lake is a great destination for a moderate day hike, or a beautiful pit stop on the way to Wildcat Beach. This hike is\u00a0mostly\u00a0within the Phillip Burton Wilderness. Please practice Leave No Trace principles. Allow 35 minutes driving time from Bear Valley to the Palomarin Trailhead.",
+    "relatedParks": [
+      {
+        "states": "CA",
+        "parkCode": "pore",
+        "designation": "National Seashore",
+        "fullName": "Point Reyes National Seashore",
+        "url": "https://www.nps.gov/pore/index.htm",
+        "name": "Point Reyes"
+      }
+    ],
+    "relatedOrganizations": [],
+    "tags": [
+      "Point reyes",
+      "Point Reyes National Seashore",
+      "hiking",
+      "Phillip Burton Wilderness",
+      "Bass Lake",
+      "Palomarin Trailhead",
+      "Palomarin",
+      "Coast Trail",
+      "coastal trail",
+      "forested trail",
+      "one to three hour hike"
+    ],
+    "latitude": "37.934111216000005",
+    "longitude": "-122.74659098199999",
+    "geometryPoiId": "1cf27a45-840b-4301-b590-8b56a5e96c7d",
+    "amenities": [],
+    "location": "Bass Lake within the Phillip Burton Wilderness, Point Reyes National Seashore",
+    "seasonDescription": "<h2>Winter</h2> <p>The heaviest rainfall occurs in the winter months. Come prepared for rain and drizzle to possibly last for several days. In between winter rains, it is often sunny, calm, and cool.</p> <h2>Spring</h2> <p>Most spring days are windy. Expect cool temperatures in March. By late May and early June, temperatures can be quite warm on the east side of Inverness Ridge, but remain mild along the coastline.</p> <h2>Summer</h2> <p>Although there is very little rain during summer months, there is often dense fog. Patchy morning fog may burn off by mid-day. Afternoons are often sunny and warm with a light breeze inland. By contrast, the beaches and headlands are often 20 degrees cooler with heavy fogs common throughout the day in July, August and September.</p> <h2>Fall</h2> <p>The coastal areas of Point Reyes experience some of the clearest days in late September, October, and early November. The occasional storm will start rolling through in late October, bringing clouds, wind, and rain. The strongest winds occur in November and December during occasional southerly gales.</p>",
+    "accessibilityInformation": "<p>The initial stretch\u00a0of the Coast Trail from Palomarin Trailhead is fairly flat and wide, about 5 to 6 feet (1.5 to 1.8 m) across. The trail surface is packed dirt with exposed roots and rocks. As the trail progresses, it becomes narrower and rutted in places. Relatively short sections of moderate to steep grade exist, primarily after the first mile (1.6 km).\u00a0</p>",
+    "isReservationRequired": "false",
+    "ageDescription": "<p>All ages.</p>",
+    "petsDescription": "<p>Pets are prohibited on the Coast Trail and at Bass Lake. Visit the park's <a href=\"https://www.nps.gov/pore/planyourvisit/pets.htm\">Pets</a> page to learn where pets are welcome at Point Reyes National Seashore.</p>",
+    "timeOfDayDescription": "<p>Point Reyes National Seashore is open daily for day-hiking from 6 am to midnight. Overnight parking and camping is only permitted with a valid <a href=\"https://www.nps.gov/pore/planyourvisit/camping.htm\">backcountry camping</a> permit.</p>",
+    "feeDescription": "",
+    "age": "",
+    "arePetsPermittedWithRestrictions": "false",
+    "activities": [
+      {
+        "id": "2",
+        "name": "Fishing"
+      }
+    ],
+    "activityDescription": "",
+    "locationDescription": "<p>Bass Lake is a small lake within the <a href=\"https://www.nps.gov/pore/learn/wilderness.htm\">Phillip Burton Wilderness</a> and is located about 3 mile (5 km) northwest of the <a href=\"https://www.nps.gov/places/point-reyes-palomarin-trailhead.htm\">Palomarin Trailhead</a>.</p> <p>From Bear Valley/Olema, head south on Highway 1 toward Bolinas and then, from just north of Bolinas, follow Mesa Road to its end at the Palomarin Trailhead. The last 1.2 miles (1.9 km) of Mesa Road is unpaved and is often severely potholed and washboarded. Allow 35 minutes drive time from\u00a0Bear Valley\u00a0to the Palomarin Trailhead.</p> <p>Please be aware that on weekends throughout the year and on many weekdays throughout the summer, the parking lot at the Palomarin Trailhead fills very early in the day. Visitors arriving late in the morning or in the afternoon may be turned away. The park will close the Palomarin area to further entry, potentially for several hours, when there are no more parking spaces available in the parking lot. Please observe all \"No Parking\" signs. If you wish to visit Bass Lake or other locations accessed via the Palomarin Trailhead, arrive early, or consider visiting mid-week.</p> <p><a href=\"https://www.nps.gov/pore/planyourvisit/directions.htm\">Directions to Bear Valley</a><br /> <a href=\"https://www.nps.gov/pore/planyourvisit/directions_inpark_highwayone.htm#palomarintrailhead\">Directions from Bear Valley to the Palomarin Trailhead</a></p>",
+    "doFeesApply": "false",
+    "longDescription": "<!--<p><strong><span style=\"color:#990000;\">The Palomarin Trailhead Parking Lot will be closed from Monday, September 9, 2024, through Friday, September 13, 2024,\u00a0for resurfacing.</span></strong>\u00a0The parking lot and trailhead\u00a0will be fully closed with no overnight parking allowed to accommodate staging equipment and materials. Large trucks will be present on Mesa and Palomarin Roads, so visitors to Bass Lake\u00a0should plan alternative parking arrangements.</p> <hr />--> <p><strong>Distance:</strong> 6 miles (9.6 km) roundtrip, moderate</p> <p>Bass Lake is a great destination for a moderate day hike, or a beautiful pit stop on the way to <a href=\"https://www.nps.gov/thingstodo/hike-to-wildcat-beach.htm\">Wildcat Beach</a>.</p> <p>Begin at the <a href=\"https://www.nps.gov/places/point-reyes-palomarin-trailhead.htm\">Palomarin Trailhead</a> and head northwest on the Coast Trail. Much of the first mile (1.6 km) of this hike offers\u00a0spectacular ocean views from the tops of\u00a0bluffs high above the surf. The Coast Trail then heads inland and drops in elevation to a valley floor before switchbacking out the other side. After climbing over a pass, one hikes past the Lake Ranch Trail junction and past a number of small ponds before reaching Bass Lake after 2.8 miles (4.5 km) of hiking. At 2.9 miles (4.6 km), an unmaintained\u00a0spur trail leads to the southwest along the northwest side of Bass Lake.</p> <p>Bass Lake is a popular, but unofficial, swimming spot; accessing the lakeside can be challenging and poison oak is common.\u00a0<em>There are no lifeguards\u2014swim at your own risk</em>.</p> <p>This hike is\u00a0mostly\u00a0within the <a href=\"https://www.nps.gov/pore/learn/wilderness.htm\">Phillip Burton Wilderness</a>. There are no toilets at Bass Lake; be sure to use the vault toilets at the Palomarin Trailhead before starting your hike. Please practice <a href=\"https://www.nps.gov/pore/planyourvisit/leavenotrace.htm\">Leave No Trace</a> principles.</p> <p>This route description alone is not a substitute for a trail map. Print out the Point Reyes National Seashore's <a href=\"https://www.nps.gov/pore/planyourvisit/upload/map_trailssouth.pdf\">South District trail map</a> (3,422 KB PDF) before your visit, or pick one up at a <a href=\"https://www.nps.gov/pore/planyourvisit/visitorcenters.htm\">visitor center</a>\u00a0on your way. Always check\u00a0<a href=\"https://www.nps.gov/pore/planyourvisit/conditions.htm\">current conditions</a>\u00a0before heading out into the park and familiarize yourself with\u00a0<a href=\"https://www.nps.gov/pore/learn/management/lawsandpolicies.htm\">park regulations</a>. \u00a0</p> <p>Visit the park's <a href=\"https://www.nps.gov/pore/planyourvisit/hiking.htm\">Hiking at Point Reyes National Seashore</a> page for hiking tips and information about trail etiquette and safety.</p> <p>Visit the park's\u00a0<a href=\"https://www.nps.gov/pore/planyourvisit/hiking_trail_advisories.htm\">Trail Advisories and Closures</a> page for current information about closed trails, trails blocked by trees, or other temporary hazards or advisories.</p>",
+    "reservationDescription": "",
+    "season": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417",
+        "name": "Trails"
+      }
+    ],
+    "durationDescription": "<p>Allow two to three hours to hike to Bass Lake and back. Allow for more time to relax at Bass Lake.</p>",
+    "arePetsPermitted": "false",
+    "timeOfDay": [
+      "Day",
+      "Dawn",
+      "Dusk"
+    ],
+    "duration": "2-4 Hours",
+    "credit": "",
+    "relevanceScore": 1.0
+  },
+  {
+    "id": "466157E1-8B45-4368-AE76-487A11BC73CB",
+    "url": "https://www.nps.gov/thingstodo/hike-to-wildcat-beach.htm",
+    "title": "Hike to Wildcat Beach",
+    "shortDescription": "Wildcat Beach is a 2.9-mile-long (4.7-kilometer-long) beach deep within the Phillip Burton Wilderness in the southern part of Point Reyes National Seashore. Many routes may be followed that lead Wildcat Beach. Walk along coastal ocean bluffs, through forested valleys, or up and over Inverness Ridge to arrive at this spectacular beach. Allow 10 minutes drive time from\u00a0Bear Valley\u00a0to the Five Brooks Trailhead and 35 minutes\u00a0to the Palomarin Trailhead.",
+    "relatedParks": [
+      {
+        "states": "CA",
+        "parkCode": "pore",
+        "designation": "National Seashore",
+        "fullName": "Point Reyes National Seashore",
+        "url": "https://www.nps.gov/pore/index.htm",
+        "name": "Point Reyes"
+      }
+    ],
+    "relatedOrganizations": [],
+    "tags": [
+      "Point reyes",
+      "Point Reyes National Seashore",
+      "hiking",
+      "Phillip Burton Wilderness",
+      "Wildcat Beach",
+      "Wildcat Camp",
+      "Wildcat Campground",
+      "Wildcat",
+      "Palomarin Trailhead",
+      "Palomarin",
+      "Bear Valley Trailhead",
+      "Five Brooks Trailhead",
+      "over three hour hike",
+      "coastal trail",
+      "forested trail"
+    ],
+    "latitude": "",
+    "longitude": "-122.791495341",
+    "geometryPoiId": "735ee528-f94d-4e33-8f36-53dab748ee56",
+    "amenities": [],
+    "location": "Wildcat Beach within the Phillip Burton Wilderness, Point Reyes National Seashore",
+    "seasonDescription": "<h2>Winter</h2> <p>The heaviest rainfall occurs in the winter months. Come prepared for rain and drizzle to possibly last for several days. More rain falls east of Inverness Ridge than on the west side. In between winter rains, it is often sunny, calm, and cool.</p> <h2>Spring</h2> <p>Most spring days are windy. Expect cool temperatures in March. By late May and early June, temperatures can be quite warm on the east side of Inverness Ridge.</p> <h2>Summer</h2> <p>Although there is very little rain during summer months, there is often dense fog. Patchy morning fog may burn off by mid-day. Afternoons are often sunny and warm with a light breeze inland. By contrast, the beaches and headlands are often 20 degrees cooler with heavy fogs common throughout the day in July, August and September.</p> <h2>Fall</h2> <p>The coastal areas of Point Reyes experience some of the clearest days in late September, October and early November. The occasional storm will start rolling through in late October, bringing clouds, wind, and rain. The strongest winds occur in November and December during occasional southerly gales.</p>",
+    "accessibilityInformation": "<p>Each of the three main routes varies in length, difficulty, and type of terrain. The route from Five Brooks via the Stewart Trail is the widest, as it's a multi-use service road\u2014it's a gravel and packed dirt path the entire way to Wildcat Camp. This route, however, gains and loses over 1,300 feet (400 meters) of elevation. The routes from Bear Valley and Palomarin follow old ranch roads which have significantly narrowed and/or degraded and have exposed roots and rocks and have become rutted in numerous locations.</p>",
+    "isReservationRequired": "false",
+    "ageDescription": "<p>All ages.</p>",
+    "petsDescription": "<p>Pets are prohibited on all trails that lead to Wildcat Beach. Visit the park's <a href=\"https://www.nps.gov/pore/planyourvisit/pets.htm\">Pets</a> page to learn where pets are welcome at Point Reyes National Seashore.</p>",
+    "timeOfDayDescription": "<p>Point Reyes National Seashore is open daily for day-hiking from 6 am to midnight. Overnight parking and camping is only permitted with a valid <a href=\"https://www.nps.gov/pore/planyourvisit/camping.htm\">backcountry camping</a> permit.</p>",
+    "feeDescription": "",
+    "age": "",
+    "arePetsPermittedWithRestrictions": "false",
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA",
+        "name": "Hiking"
+      }
+    ],
+    "activityDescription": "",
+    "locationDescription": "<p>Wildcat Beach is a 2.9-mile-long (4.7-kilometer-long) beach deep within the <a href=\"https://www.nps.gov/pore/learn/wilderness.htm\">Phillip Burton Wilderness</a> in the southern part of Point Reyes National Seashore. Many routes lead to Wildcat Beach from the three closest\u00a0trailheads, e.g., <a href=\"https://www.nps.gov/places/point-reyes-bear-valley-trailhead.htm\">Bear Valley Trailhead</a>, <a href=\"https://www.nps.gov/places/point-reyes-five-brooks-trailhead.htm\">Five Brooks Trailhead</a>, and <a href=\"https://www.nps.gov/places/point-reyes-palomarin-trailhead.htm\">Palomarin Trailhead</a>.</p> <p><a href=\"https://www.nps.gov/pore/planyourvisit/directions.htm\">Directions to Bear Valley</a><br /> <a href=\"https://www.nps.gov/pore/planyourvisit/directions_inpark_highwayone.htm#fivebrooks\">Directions from Bear Valley to the Five Brooks Trailhead</a><br /> <a href=\"https://www.nps.gov/pore/planyourvisit/directions_inpark_highwayone.htm#palomarintrailhead\">Directions from Bear Valley to the Palomarin Trailhead</a></p> <p>Please be aware that on weekends throughout the year and on many weekdays throughout the summer, the parking lot at the Palomarin Trailhead fills very early in the day. Visitors arriving late in the morning or in the afternoon may be turned away. The park will close the Palomarin area to further entry, potentially for several hours, when there are no more parking spaces available in the parking lot. Please observe all \"No Parking\" signs. If you wish to visit Bass Lake or other locations accessed via the Palomarin Trailhead, arrive early, or consider visiting mid-week.</p>",
+    "doFeesApply": "false",
+    "longDescription": "<!--<p><strong><span style=\"color:#990000;\">The Palomarin Trailhead Parking Lot will be closed from Monday, September 9, 2024, through Friday, September 13, 2024,\u00a0for resurfacing.</span></strong>\u00a0The parking lot and trailhead\u00a0will be fully closed with no overnight parking allowed to accommodate staging equipment and materials. Large trucks will be present on Mesa and Palomarin Roads, so visitors to Wildcat Beach\u00a0should plan alternative parking arrangements.</p> <hr />--> <p><strong>Distance:</strong><br /> 11 miles (17.6 km) roundtrip\u00a0from the <a href=\"https://www.nps.gov/places/point-reyes-palomarin-trailhead.htm\">Palomarin Trailhead</a><br /> 12.6 miles (20.3 km) roundtrip from the <a href=\"https://www.nps.gov/places/point-reyes-bear-valley-trailhead.htm\">Bear Valley Trailhead</a><br /> 13.4 miles (21.6 km) roundtrip from the <a href=\"https://www.nps.gov/places/point-reyes-five-brooks-trailhead.htm\">Five Brooks Trailhead</a></p> <p><a href=\"https://www.nps.gov/places/point-reyes-wildcat-beach.htm\">Wildcat Beach</a> is a 2.9-mile-long (4.7-kilometer-long) beach deep within the <a href=\"https://www.nps.gov/pore/learn/wilderness.htm\">Phillip Burton Wilderness</a> in the southern part of the national seashore. To get to Wildcat Beach, you can start from a number of different trailhead, although the Palomarin, Bear Valley, or Five Brooks trailheads are the closest. The following directions from any of these closest trailheads will bring you to Wildcat Camp, where there are vault toilets,\u00a0potable water, and the only safe location at which to get onto Wildcat Beach. A well-worn trail leads along the south side of Wildcat Camp to the beach.</p> <p>These\u00a0route descriptions alone are not a substitute for a trail map. Print out the park's\u00a0<a href=\"https://www.nps.gov/pore/planyourvisit/upload/map_trailssouth.pdf\">South District\u00a0trail map</a>\u00a0(3,422 KB PDF) before your visit, or pick one up at a\u00a0<a href=\"https://www.nps.gov/pore/planyourvisit/visitorcenters.htm\">visitor center</a>\u00a0on your way.</p> <p>Always check\u00a0<a href=\"https://www.nps.gov/pore/planyourvisit/conditions.htm\">current conditions</a>\u00a0before heading out into the park and familiarize yourself with <a href=\"https://www.nps.gov/pore/learn/management/lawsandpolicies.htm\">park regulations</a>. Please practice <a href=\"https://www.nps.gov/pore/planyourvisit/leavenotrace.htm\">Leave No Trace</a> principles.</p> <p>Visit the park's <a href=\"https://www.nps.gov/pore/planyourvisit/hiking.htm\">Hiking at Point Reyes National Seashore</a> page for hiking tips and information about trail etiquette and safety.</p> <p>Visit the park's\u00a0<a href=\"https://www.nps.gov/pore/planyourvisit/hiking_trail_advisories.htm\">Trail Advisories and Closures</a> page for current information about closed trails, trails blocked by trees, or other temporary hazards or advisories.</p> <h2>Hiking Directions To Wildcat Beach</h2> <h3>From Palomarin Trailhead</h3> <!-- <p><span style=\"color:#990000;\">Due to a washout along Palomarin Road, Mesa Road and Palomarin Road\u00a0are closed to motor traffic north of the Commonweal entrance until further notice.</span> Hikers wishing to go to Wildcat Beach, Wildcat Campground, or Alamere Falls can begin their hike at Five Brooks Trailhead, instead.</p>--> <p>Follow the Coast Trail northwest as it meanders along an ocean cliff top for approximately one mile (1.6 km). The Coast Trail then heads inland and drops into a small valley before ascending switchbacks up the other side. Climb over a pass, and hike past a number of small ponds before reaching Bass Lake after 2.8 miles (4.5 km) of hiking. In another 0.6 miles (1 km) arrive at a view of Pelican Lake. Continuing on 0.8 miles (1.3 km) leads to the junction with the Ocean Lake Loop Trail. Stay right to remain on the Coast Trail as it heads a bit further inland through coastal scrub and forest, or turn left on to the Ocean Lake Loop Trail, which drops initially to pass by Ocean Lake, but then climbs steeply to reach the top of some coastal bluffs with views looking up and down the shoreline. Both routes reconnect after 1.1 miles (1.7 km). After this point you'll be back on the Coast Trail for a final 0.2 miles (0.3 km) to Wildcat Campground.</p> <h3>From Bear Valley Trailhead</h3> <p>Follow the relatively flat Bear Valley Trail south for 3.1 miles (5 km) to the Glen Trail. Turn left onto the Glen Trail and begin climbing up the side of a ridge. After 0.6 miles (1 km), keep right to stay on the Glen Trail. After another 0.4 miles (0.6 km) keep left to stay on the Glen Trail. Hike for 0.5 miles (0.8 km) to the intersection with the Stewart Trail. Turn right and follow the Stewart Trail 1.2 miles (1.9 km) downhill to get to Wildcat Campground.</p> <h3>From Five Brooks Trailhead</h3> <p>Follow the Stewart Trail northwest for 0.3 miles (0.5 km) to the junction with the Olema Valley Trail. Keep right to stay on the Stewart Trail as it begins a long climb up the side of Inverness Ridge. After 0.8 miles (1.3 km), the Greenpicker Trail branches off to the right at a switchback. Hikers may wish to shorten their hike by 0.7 miles (1.2 km) by following the Greenpicker Trail to the top of the ridge, but be forewarned that the Greenpicker Trail is steeper than the Stewart Trail. Alternatively, continue on the Stewart Trail as it switchbacks 2.6 miles (4.2 km) up the side of the ridge to Fir Top, the highest location (1324 ft/404 m) along the southern end of Inverness Ridge. Due to the dense Douglas fir forests, there are no far-reaching views. Hikers on the Greenpicker Trail can return to the Stewart Trail at this location. Continue straight on the Stewart Trail as it descends 2.7 miles (4.3 km) from the top of the ridge to Wildcat Camp.</p>",
+    "reservationDescription": "",
+    "season": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417",
+        "name": "Trails"
+      }
+    ],
+    "durationDescription": "<p>Allow 4 to 6.5 hours to hike to Wildcat Beach and back. Allow for more time to relax and/or explore Wildcat Beach.</p>",
+    "arePetsPermitted": "false",
+    "timeOfDay": [
+      "Day",
+      "Dawn",
+      "Dusk"
+    ],
+    "duration": "4-7 Hours",
+    "credit": "",
+    "relevanceScore": 1.0
+  },
+  {
+    "id": "FF775761-4907-40BF-9389-C89B23664952",
+    "url": "https://www.nps.gov/thingstodo/walk-the-cross-marin-trail.htm",
+    "title": "Walk the Cross Marin Trail",
+    "shortDescription": "The up-to-10.6-miles- roundtrip Cross Marin Trail is a relatively flat, easy trail that follows\u00a0the historic North Pacific Coast Railroad right-of-way paralleling Lagunitas Creek. Pets are permitted on the Cross Marin Trail and must be on a six-foot or shorter leash at all times. Allow about 5 minutes to drive from Bear Valley to the trail's northern trailhead.",
+    "relatedParks": [],
+    "relatedOrganizations": [],
+    "tags": [
+      "Point Reyes National Seashore",
+      "Point reyes",
+      "Golden Gate National Recreation Area",
+      "Samuel P. Taylor State Park",
+      "Cross Marin Trail",
+      "Cross Marin",
+      "trail",
+      "hiking",
+      "dog friendly",
+      "pet friendly",
+      "horse riding",
+      "Mountain Biking",
+      "one hour hike",
+      "one to three hour hike",
+      "over three hour hike",
+      "forested trail"
+    ],
+    "latitude": "38.05013229112687",
+    "longitude": "-122.76032924619358",
+    "geometryPoiId": "",
+    "amenities": [],
+    "location": "Cross Marin Trailhead, Golden Gate National Recreation Area",
+    "seasonDescription": "<h2>Winter</h2> <p>The heaviest rainfall occurs in the winter months. Come prepared for rain and drizzle to possibly last for several days. In between winter rains, it is often sunny, calm, and cool.</p> <h2>Spring</h2> <p>Most spring days are windy. Expect cool temperatures in March. By late May and early June, temperatures can be quite pleasant.</p> <h2>Summer</h2> <p>Although there is very little rain during summer months, there is often dense fog, which tends to burn off by mid-day. Afternoons are often sunny and warm to hot with a light breeze.</p> <h2>Fall</h2> <p>Point Reyes experiences some of the clearest days in late September, October, and early November. The occasional storm will start rolling through in late October, bringing clouds, wind, and rain. The strongest winds occur in November and December during occasional southerly gales.</p>",
+    "accessibilityInformation": "<p>The northern 3.2 miles (5.1 km) of the Cross Marin Trail is an eight-foot-wide (2.4-meter-wide) paved path along an old railroad grade, so there is very relatively little change in elevation.\u00a0Unfortunately, over the years since it was last paved, the surface has degraded a bit and depressions have developed in a number of locations. The southern 2.1 miles (3.4 km) similarly follows the old railroad grade with relatively little change in elevation and is approximately\u00a0eight feet wide (2.4 meters wide), but is a gravel path.\u00a0</p>",
+    "isReservationRequired": "false",
+    "ageDescription": "<p>All ages.</p>",
+    "petsDescription": "<p>Pets are permitted on the Cross Marin Trail, as well as the Jewell Trail, which intersects with the Cross Marin Trail. Aside from at the parking areas, pets are not permitted beyond the Cross Marin Trail.\u00a0<a href=\"https://www.nps.gov/pore/planyourvisit/upload/map_dogareas_bolinas_ridge.pdf\">Download the map showing the NPS-managed trails that are open for pets along Bolinas Ridge.</a> (4,592 KB PDF)</p> <p>Pets must be on a leash at all times; the leash must be no longer than 6 feet (1.8 m).</p> <p>Visit Point Reyes National Seashore's <a href=\"https://www.nps.gov/pore/planyourvisit/pets.htm\">Pets</a> page for more information.</p>",
+    "timeOfDayDescription": "<p>The Cross Marin Trail north of the Jewell Trail is open\u00a0for day-hiking\u00a0from 6 am to midnight. The Cross Marin Trail through Samuel P. Taylor State Park is open from\u00a08 am until sunset.</p>",
+    "feeDescription": "",
+    "age": "",
+    "arePetsPermittedWithRestrictions": "false",
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA",
+        "name": "Hiking"
+      }
+    ],
+    "activityDescription": "",
+    "locationDescription": "<p>The <a href=\"https://www.nps.gov/places/golden-gate-cross-marin-trailhead.htm\">northern trailhead</a> for the Cross Marin Trail is located at the northwest corner of the intersection of Sir Francis Drake Boulevard and Platform Bridge Road, 1.8 miles (2.9 km) east of Olema.</p> <p>There is limited parking along the old (now largely decommissioned) route of Sir Francis Drake Boulevard north of and parallel to the current highway west of the bridge that crosses Lagunitas Creek. From this parking area, walk a short distance east toward Lagunitas Creek\u00a0and turn right on to the Cross Marin Trail (the paved path that parallels the creek on its west side as it passes under Sir Francis Drake Boulevard).</p> <p>Additional roadside parking is available along the west side of Platform Bridge Road just north of its intersection with\u00a0Sir Francis Drake Boulevard. Walk across\u00a0the Old Tocaloma/Platform Bridge\u00a0(which is closed to automobile traffic)\u00a0and turn left onto the Cross Marin Trail.</p> <p>The Cross Marin Trail may also be reached from various locations within <a href=\"https://www.parks.ca.gov/?page_id=469\">Samuel P. Taylor State Park</a>.</p> <p><a href=\"https://www.nps.gov/pore/planyourvisit/directions.htm\">Directions to Bear Valley</a><br /> <a href=\"https://www.nps.gov/pore/planyourvisit/directions_inpark_sfdb.htm#crossmarintrailhead\">Directions from Bear Valley to Cross Marin Trailhead</a></p>",
+    "doFeesApply": "false",
+    "longDescription": "<p><strong>Distance:</strong> up to 10.6 miles (17 km) roundtrip<br /> <strong>Difficulty:</strong> Easy</p> <p>The Cross Marin Trail follows\u00a0the historic North Pacific Coast Railroad right-of-way as it\u00a0parallels Lagunitas Creek, resulting in a trail that has relatively little change in elevation. Pets are permitted on the Cross Marin Trail and must be on a six-foot or shorter leash at all times. Visit Point Reyes National Seashore's <a href=\"https://www.nps.gov/pore/planyourvisit/pets.htm\">Pets</a> page for additional regulations and safety tips. The Cross Marin Trail is shared with bike and horse riders.</p> <p>This is an out-and-back trail (although connecting trails offer the opportunity of loop hikes), so it provides visitors with the flexibility to choose how long they want to make their adventure. The Cross Marin Trail spans 5.3 miles (17.6 km) from its <a href=\"https://www.nps.gov/places/golden-gate-cross-marin-trailhead.htm\">northern trailhead</a> along Sir Francis Drake Boulevard to its southern terminus at the Leo T. Cronin Fish Viewing Area along the southeast border of <a href=\"https://www.parks.ca.gov/?page_id=469\">Samuel P. Taylor State Park</a>. Turn around and retrace your steps whenever you are ready. The trail description below proceeds from north to south.</p> <p>The northernmost 1.5 mile (2.4 km) of the Cross Marin Trail passes through streamside woodlands, including\u00a0a few small copses of redwoods, and meadows. After intersecting with the Jewell Trail (which heads steeply uphill to <a href=\"https://www.nps.gov/thingstodo/hike-the-bolinas-ridge-trail.htm\">Bolinas Ridge Trail</a> to the west), the Cross Marin Trail enters the redwood forest protected within Samuel P. Taylor State Park.</p> <p>Another 0.8 miles (1.3 km) will bring the trail user to the site of Samuel P. Taylor's paper mill, where there are a few wayside exhibits. State park employee housing is located in this area. Please respect the residents' privacy by staying on official trails and away from the residences. Camp Taylor, the state park's campground, is located 0.8 miles (1.3 km) further along the Cross Marin Trail.</p> <p>Continue another 0.2 miles (0.3 km) to reach the Redwood Grove group picnic area, which is located across the creek via an automobile bridge from the Azalea Day Use lot. The Azalea Day Use lot is located just inside the entrance from Sir Francis Drake Boulevard to\u00a0Camp Taylor and provides an additional location to start a hike on the Cross Marin Trail. (Samuel P. Taylor does have an entrance fee for parking at the\u00a0Azalea Day Use lot.)</p> <p>The Cross Marin Trail's surface changes from paved to gravel at the south end of the Redwood Grove group picnic area. The Cross Marin Trail crosses Lagunitas Creek and Sir Francis Drake Boulevard 0.6 miles (1 km) later, just before the Irving group picnic area. Follow the gravel trail for an additional 1.4 miles (2.2 km)\u00a0to reach the Cross Marin Trail's southern terminus at the the Leo T. Cronin Fish Viewing Area. From here, one could head up the Shafter Grade to connect with the Bolinas Ridge Trail, providing\u00a0options for loop hikes in excess of 10.3 miles (16.5 km).</p> <p>The Ox Trail, the accessible South Creek Trail, the Pioneer Tree Trail, and the Barnabe Road/Trail also intersect at various locations along the Cross Marin Trail within the state park. Visit <a href=\"https://www.parks.ca.gov/?page_id=469\">Samuel P. Taylor State Park's website</a> for more information on these routes.</p> <p>This route description alone is not a substitute for a trail map. Print out the park's\u00a0<a href=\"https://www.nps.gov/pore/planyourvisit/upload/map_trailssouth.pdf\">South District\u00a0trail map</a> (3,422 KB PDF) and Samuel P. Taylor State Park's map (found under the \"Brochures\" tab on the <a href=\"https://www.parks.ca.gov/?page_id=469\">state park's website</a>) before your visit, or pick up the trail map at a\u00a0<a href=\"https://www.nps.gov/pore/planyourvisit/visitorcenters.htm\">visitor center</a>\u00a0on your way. (While designated as part of Golden Gate National Recreation Area, the northern 1.5 miles (2.4 km) of the Cross Marin Trail are managed by Point Reyes National Seashore.)</p> <p>This route description alone is not a substitute for a trail map. Print out Point Reyes National Seashore's\u00a0<a href=\"https://www.nps.gov/pore/planyourvisit/upload/map_trailssouth.pdf\">South District\u00a0trail map</a> (3,422 KB PDF) before your visit, or pick up the trail map at the\u00a0<a href=\"https://www.nps.gov/pore/planyourvisit/visitorcenters.htm\">Bear Valley Visitor Center</a>\u00a0on your way. (While designated as part of Golden Gate National Recreation Area, the northern 1.5 miles (2.4 km) of the Cross Marin Trail are managed by Point Reyes National Seashore.)</p> <p>Always check\u00a0<a href=\"https://www.nps.gov/pore/planyourvisit/conditions.htm\">current conditions</a>\u00a0before heading out into the park and familiarize yourself with <a href=\"https://www.nps.gov/pore/learn/management/lawsandpolicies.htm\">park regulations</a>. Please practice <a href=\"https://www.nps.gov/pore/planyourvisit/leavenotrace.htm\">Leave No Trace</a> principles.</p> <p>Visit the park's <a href=\"https://www.nps.gov/pore/planyourvisit/hiking.htm\">Hiking at Point Reyes National Seashore</a> page for hiking tips and information about trail etiquette and safety.</p> <p>Visit the park's\u00a0<a href=\"https://www.nps.gov/pore/planyourvisit/hiking_trail_advisories.htm\">Trail Advisories and Closures</a> page for current information about closed trails, trails blocked by trees, or other temporary hazards or advisories.</p>",
+    "reservationDescription": "",
+    "season": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417",
+        "name": "Trails"
+      }
+    ],
+    "durationDescription": "<p>The Cross Marin Trail spans 5.3 miles (8.5 km) from its <a href=\"https://www.nps.gov/places/golden-gate-cross-marin-trailhead.htm\">northern trailhead</a> along Sir Francis Drake Boulevard to its southern terminus at the Leo T Cronin Fish Viewing Area at the southeast border of Samuel P. Taylor State Park. Allow 2.5 hours for a one-way hike (if you have vehicles at both ends of the trail) or 5 hours to hike the entire 10.6 miles (17 km) roundtrip. However, it is an out-and-back trail, so it offers visitors the flexibility to choose how long they want to make their adventure. Connecting trails also offer the opportunity for loop hikes.</p>",
+    "arePetsPermitted": "true",
+    "timeOfDay": [
+      "Day",
+      "Dawn",
+      "Dusk"
+    ],
+    "duration": "1-5 Hours",
+    "credit": "",
+    "relevanceScore": 1.0
+  }
+]
