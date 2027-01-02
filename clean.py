@@ -1,3 +1,4 @@
+import json
 #helper functions for cleaning data 
 from bs4 import BeautifulSoup
 
@@ -19,8 +20,54 @@ def strip_html(text):
     info = " ".join(data.split()) #removes extra spaces 
     return info
 
+def clean_hike(raw): #cleans the raw data and returns a dict with required fields
+    #hike or not hike?
+    is_hike = False 
+    for activity in raw["activities"]:
+        if "hik" in activity["name"].lower():
+            is_hike = True  #it is a hike if "hik" is there
+    if not is_hike:
+        return None
+
+    #does it have coordinates?
+    lat = to_float(raw["latitude"])
+    lon = to_float(raw["longitude"])
+    if lat is None or lon is None:
+        return None
+
+    #does it belong to a park?
+    if len(raw["relatedParks"]) == 0:
+        return None
+
+    park = raw["relatedParks"][0]   #the first park in the list
+
+    return {
+        "id": raw["id"],
+        "url": raw["url"],
+        "name": raw["title"],
+        "park_code": park["parkCode"],
+        "park_name": park["fullName"],
+        "states": park["states"],
+        "description": strip_html(raw["longDescription"]),
+        "short_description": strip_html(raw["shortDescription"]),
+        "duration_text": strip_html(f"{raw["duration"]} {raw["durationDescription"]}"),
+        "lat": lat,
+        "lon": lon,
+        "pets_allowed": to_bool(raw["arePetsPermitted"]),
+    }
+
+def clean_all(raw): #takes whole list and returns only clean hikes
+    cleaned = []
+    for record in raw:
+        hike = clean_hike(record)
+        if hike is not None:  #if it is a hike, add to cleaned list
+            cleaned.append(hike)
+    return cleaned
+
 if __name__ == "__main__":
-    print(to_bool("true"), to_bool("false"), to_bool(""))
-    print(to_float("38.593098"), to_float(""))
-    print(strip_html("<p>A 1.6-mile circuit.</p>\n<p>Easy</p>"))
-    print(repr(strip_html("")))
+    with open("data/raw_things.json", "r") as file:
+        raw = json.load(file)
+    hikes = clean_all(raw)
+    with open("data/trails.json", "w") as file:
+        json.dump(hikes, file, indent=2)
+    print(f"Kept {len(hikes)} of {len(raw)} records")
